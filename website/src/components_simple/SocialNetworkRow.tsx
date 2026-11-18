@@ -13,7 +13,7 @@ const socialNetworkIcon = (socialNetwork: SocialNetwork) => {
     case 'TIKTOK':
       return 'tiktok'
     case 'TWITTER':
-      return 'twitter'
+      return 'x'
     case 'LINKEDIN':
       return 'linkedin'
     case 'SNAPCHAT':
