@@ -67,13 +67,7 @@ const AcknowledgementLayout: React.FC<AcknowledgementLayoutProps> = ({
             </p>
           </>
         )}
-        <p className="mb-14">
-          {m.acknoledgment.emailForErrorInReport}
-
-          <a href={`mailto:${appConfig.contactEmail}?subject=incident`} className="text-scbluefrance">
-            {appConfig.contactEmail}
-          </a>
-        </p>
+        <p className="mb-14" dangerouslySetInnerHTML={{__html: m.acknoledgment.signature}} />
         <LinkBackToHome isWebView={isWebView} lang={currentLang} />
       </div>
     </>
