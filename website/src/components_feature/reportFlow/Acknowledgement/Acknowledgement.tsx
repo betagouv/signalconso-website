@@ -79,7 +79,7 @@ export const AcknowledgementInner = ({
   const subProps = {isWebView, createdReport}
   return fnSwitch(reportCase, {
     [AcknowledgmentCases.ReponseConso]: () => (
-      <AcknowledgementLayout title={m.acknoledgment.whatWillHappenNow} {...subProps}>
+      <AcknowledgementLayout title={m.acknoledgment.whatWillHappen} {...subProps}>
         <List>
           <ListItem>
             <span dangerouslySetInnerHTML={{__html: m.acknoledgment.questionTransmittedToDGCCRF}} />
@@ -93,7 +93,7 @@ export const AcknowledgementInner = ({
     ),
     [AcknowledgmentCases.ForeignCompany]: () => (
       <AcknowledgementLayout
-        title={m.acknoledgment.whatWillHappenToCompany}
+        title={m.acknoledgment.whatWillHappen}
         showChargeBack={createdReport.tags.includes('LitigeContractuel') && !!createdReport.websiteURL}
         {...subProps}
       >
@@ -131,13 +131,18 @@ export const AcknowledgementInner = ({
       </AcknowledgementLayout>
     ),
     [AcknowledgmentCases.FrenchCompanyWithoutSIRET]: () => (
-      <AcknowledgementLayout title={m.acknoledgment.whatWillHappenToCompany} {...subProps}>
-        <p dangerouslySetInnerHTML={{__html: m.acknoledgment.reportTransmittedToDGCCRF}} />
+      <AcknowledgementLayout title={m.acknoledgment.whatWillHappen} {...subProps}>
+        <List>
+          <ListItem>
+            <p className="!m-0" dangerouslySetInnerHTML={{__html: m.acknoledgment.reportNotSentToCompany}} />
+          </ListItem>
+          <ListItem>{m.acknoledgment.reportTransmittedToDGCCRF}</ListItem>
+        </List>
       </AcknowledgementLayout>
     ),
     [AcknowledgmentCases.ContractualDisputeWithSIRET]: () => (
       <AcknowledgementLayout
-        title={m.acknoledgment.whatWillHappenToCompany}
+        title={m.acknoledgment.whatWillHappen}
         showChargeBack={createdReport.tags.includes('LitigeContractuel') && !!createdReport.websiteURL}
         {...subProps}
       >
@@ -150,16 +155,14 @@ export const AcknowledgementInner = ({
       </AcknowledgementLayout>
     ),
     [AcknowledgmentCases.Default]: () => (
-      <AcknowledgementLayout title={m.acknoledgment.whatWillHappenToCompany} {...subProps}>
-        {createdReport.contactAgreement ? (
-          <>
-            <p dangerouslySetInnerHTML={{__html: m.acknoledgment.companyReceivesReport}} />
-          </>
-        ) : (
-          <>
-            <p dangerouslySetInnerHTML={{__html: m.acknoledgment.companyReceivesReportWithoutIdentity}} />
-          </>
-        )}
+      <AcknowledgementLayout title={m.acknoledgment.whatWillHappen} {...subProps}>
+        <List>
+          <ListItem>{m.acknoledgment.companyReceivesReport}</ListItem>
+          <ListItem>{m.acknoledgment.readReceiptInfo}</ListItem>
+          <ListItem>{m.acknoledgment.companyHasTwoMonths}</ListItem>
+          <ListItem>{m.acknoledgment.companyreminder}</ListItem>
+          <ListItem>{m.acknoledgment.savedInDGCCRFDB}</ListItem>
+        </List>
       </AcknowledgementLayout>
     ),
   })
