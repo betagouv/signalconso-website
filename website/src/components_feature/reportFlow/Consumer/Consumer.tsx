@@ -17,10 +17,9 @@ import {ReactNode, useCallback, useEffect, useId} from 'react'
 import {Controller, useForm, UseFormReturn} from 'react-hook-form'
 import {StandardSubcategory} from 'shared/anomalies/Anomaly'
 import {ScAlert} from '../../../components_simple/ScAlert'
-import {ScRadioButtons} from '../../../components_simple/formInputs/ScRadioButtons'
+import {ScCheckbox} from '../../../components_simple/formInputs/ScCheckbox'
 import {getApiErrorId, useToastError} from '../../../hooks/useToastError'
 import {PartialReport, useReportFlowContext} from '../ReportFlowContext'
-import {ConsumerAnonymousInformation} from './ConsumerAnonymousInformation'
 import {ConsumerValidationDialog2, openConsumerValidationModal} from './ConsumerValidationDialog'
 
 interface ConsumerForm {
@@ -131,7 +130,7 @@ export const ConsumerInner = ({
   }, [autoSave])
 
   const toastError = useToastError()
-  const watchContactAgreement = _form.watch('contactAgreement')
+  const contactAgreementChecked = _form.watch('contactAgreement') === true
 
   const subcategories = getSubcategories(draft)
   const clientReferenceInput = last(
@@ -155,8 +154,9 @@ export const ConsumerInner = ({
       consumer: consumer,
       contactAgreement: (() => {
         if (!transmittable) return false
-        if (contactAgreement === undefined) {
-          throw new Error('contactAgreement should be defined at this stage')
+        // SC-29 : plus d'option « Je ne partage pas », les coordonnées sont toujours transmises à l'entreprise
+        if (contactAgreement !== true) {
+          throw new Error('contactAgreement should be true at this stage')
         }
         return contactAgreement
       })(),
@@ -258,45 +258,38 @@ export const ConsumerInner = ({
           />
           {showContactAgreement && (
             <>
+              {/* SC-29 : le partage des coordonnées est obligatoire pour continuer (case à cocher, « Suivant » grisé tant qu'elle n'est pas cochée) */}
+              <p className="mb-2 font-medium">
+                {/* ri-shake-hands-line would be great here but it doesn't work right now because codegouv DSFR is not up to date with remixicon */}
+                <WithIcon icon="ri-user-shared-line">{m.contactAgreementLabel}</WithIcon>
+              </p>
               <Controller
                 control={_form.control}
                 name="contactAgreement"
-                defaultValue={draft.step4?.contactAgreement}
+                defaultValue={draft.step4?.contactAgreement === true}
                 rules={{
                   validate: {
-                    isChecked: value => {
-                      return value !== undefined || m.required
-                    },
+                    isChecked: value => value === true || m.required,
                   },
                 }}
                 render={({field}) => (
-                  <ScRadioButtons
-                    {...field}
-                    title={
-                      //  ri-shake-hands-line would be great here but it doesn't work right now because codegouv DSFR is not up to date with remixicon
-                      <WithIcon icon="ri-user-shared-line">{m.contactAgreementLabel}</WithIcon>
-                    }
-                    titleSoberStyle
+                  <ScCheckbox
+                    name={field.name}
+                    onBlur={field.onBlur}
+                    onChange={field.onChange}
+                    checked={field.value === true}
                     required
-                    error={getErrors('contactAgreement').error}
-                    errorMessage={getErrors('contactAgreement').helperText}
-                    options={[
-                      {
-                        label: m.contactAgreementTrueTitle,
-                        description: <span className="text-sm" dangerouslySetInnerHTML={{__html: m.contactAgreementTrueDesc}} />,
-                        value: true,
-                      },
-                      {
-                        label: m.contactAgreementFalseTitle,
-                        description: <span className="text-sm" dangerouslySetInnerHTML={{__html: m.contactAgreementFalseDesc}} />,
-                        value: false,
-                      },
-                    ]}
+                    label={
+                      <>
+                        <span className="font-medium">{m.contactAgreementTrueTitle}</span>
+                        <span className="text-sm" dangerouslySetInnerHTML={{__html: m.contactAgreementTrueDesc}} />
+                      </>
+                    }
                   />
                 )}
               />
-              {watchContactAgreement === true && <ConsumerShareInformation />}
-              {watchContactAgreement === false && <ConsumerAnonymousInformation />}
+              <ConsumerShareInformation />
+              {!contactAgreementChecked && <p className="text-xs mt-4 mb-0">{m.contactAgreementNextDisabledHelp}</p>}
             </>
           )}
         </div>
@@ -304,6 +297,7 @@ export const ConsumerInner = ({
       <ConsumerValidationDialog2 consumerEmail={_form.getValues().email} onValidated={saveAndNext} />
       <NextStepButton
         loadingNext={_checkEmail.isPending}
+        disabled={showContactAgreement && !contactAgreementChecked}
         onNext={() => {
           _form.handleSubmit(async form => {
             try {

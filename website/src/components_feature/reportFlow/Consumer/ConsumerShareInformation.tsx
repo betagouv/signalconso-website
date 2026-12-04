@@ -11,7 +11,6 @@ export function ConsumerShareInformation() {
         className="fr-alert fr-alert--info rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-scbluefrance"
       >
         <h3 className="fr-alert__title">{m.companyWillKnowYourIdentity}</h3>
-        <p className="mb-0">{m.consumerShareInformation}</p>
       </div>
     </Animate>
   )

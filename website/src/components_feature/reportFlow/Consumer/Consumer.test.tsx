@@ -92,16 +92,14 @@ describe('Consumer', () => {
       })
     })
 
-    it('should work when refuse contact agreement', async () => {
-      fireEvent.click(app.getByText(app.m.contactAgreementFalseTitle))
-      submit()
-      await waitFor(() => {
-        const expected: Report['step4'] = {
-          consumer: Fixture.consumer,
-          contactAgreement: false,
-        }
-        expect(submitted).toEqual(expected)
-      })
+    it('has the sharing box already checked when the draft says so', async () => {
+      expect(app.container.querySelector<HTMLInputElement>('input[type=checkbox]')!.checked).toBe(true)
+      expect(app.container.querySelector('.stepper-next-button')).not.toBeDisabled()
+    })
+
+    it('has no way to refuse sharing the contact details', async () => {
+      expect(app.queryByText('Je ne partage pas')).toBeNull()
+      expect(app.container.querySelectorAll('input[type=radio]').length).toEqual(0)
     })
   })
 
@@ -132,7 +130,17 @@ describe('Consumer', () => {
       )
     })
 
+    it('disables the next button until the sharing box is checked', async () => {
+      const next = app.container.querySelector('.stepper-next-button')!
+      expect(next).toBeDisabled()
+      expect(app.queryByText(app.m.contactAgreementNextDisabledHelp)).not.toBeNull()
+      fireEvent.click(app.container.querySelector('input[type=checkbox]')!)
+      await waitFor(() => expect(next).not.toBeDisabled())
+      expect(app.queryByText(app.m.contactAgreementNextDisabledHelp)).toBeNull()
+    })
+
     it('should show errors when trying to submit without values', async () => {
+      fireEvent.click(app.container.querySelector('input[type=checkbox]')!)
       submit()
       await waitFor(() => {
         expect(app.container.querySelectorAll('.sctextinput .fr-error-text').length).toEqual(3)
@@ -147,7 +155,7 @@ describe('Consumer', () => {
         target: {value: Fixture.consumer.referenceNumber},
       })
       fireEvent.change(app.container.querySelector('[name=email]')!, {target: {value: Fixture.consumer.email}})
-      fireEvent.click(app.container.querySelector('input[type=radio]')!)
+      fireEvent.click(app.container.querySelector('input[type=checkbox]')!)
 
       submit()
       await waitFor(() => {
