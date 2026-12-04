@@ -54,7 +54,10 @@ export function ReportFlowStepperHeader(
                 {...(isPrevBackToHome
                   ? {
                       linkProps: {
-                        href: pagesDefs.index.url,
+                        href: pagesDefs.consoGouv.url,
+                        // react-dsfr ouvre les liens externes dans un nouvel onglet par défaut :
+                        // le ticket demande une redirection (même onglet), comme pour l'espace pro dans l'en-tête
+                        target: '_self',
                       },
                     }
                   : {

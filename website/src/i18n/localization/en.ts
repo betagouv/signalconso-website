@@ -702,11 +702,8 @@ export const en = {
         'The trademarks, logos, signs and any other content of the online interface are protected by the Intellectual Property Code and more particularly by copyright.',
     },
     footer: {
-      text1:
-        'SignalConso is a free public service that allows consumers to report issues they experience with companies and businesses.  Make a report, resolve an issue you are experiencing, or find out about your rights.',
-      text2: 'It is published by the ',
-      dgccrfLink: 'Directorate General for Competition Policy, Consumer Affairs and Fraud Control (DGCCRF)',
-      homeLinkTitle: 'DGCCRF (Go to the main page)',
+      consoGouvText:
+        'Conso.gouv is a free service that helps consumers with their procedures: make a complaint to a company, report a problem or ask a question to the DGCCRF (Directorate General for Competition Policy, Consumer Affairs and Fraud Control).',
       connexionLinkTitle: 'DGCCRF staff access',
       privacyTitle: 'Tracking and privacy',
       cookiesTitle: 'About cookies',
@@ -721,8 +718,8 @@ export const en = {
       linkedinTitle: 'Follow Fraud Control on LinkedIn (opens in new window)',
     },
     header: {
-      logoLinkLabel: 'SignalConso - République Française (Go to the main page)',
-      homeLinkTitle: `SignalConso (Go to the main page)`,
+      logoLinkLabel: 'Conso.gouv.fr - République Française (Go to the main page)',
+      consoGouvTagline: 'The portal dedicated to consumer information and protection',
       connexionLinkTitle: `Business owners portal`,
       indexLinkTitle: 'Report an issue',
       commentCaMarcheLinkTitle: 'How does it work?',

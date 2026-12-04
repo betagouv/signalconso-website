@@ -21,16 +21,18 @@ const PlanDuSite = async (props: PageComponentProps) => {
         <h1>{m.planDuSite.pageTitle}</h1>
         <h2 className="fr-h4">{m.planDuSite.generalPagesSection}</h2>
         <ul>
-          <BasicPageLink page="index" label={m.planDuSite.reportIncident} {...{lang}} />
+          {/* SC-70 : « Accueil » et « Contact » mènent au portail conso.gouv.fr */}
+          <li>
+            <Link href={pagesDefs.consoGouv.url}>{m.menu_home}</Link>
+          </li>
           <BasicPageLink page="suiviEtViePrivee" label={m.planDuSite.audiencePrivacy} {...{lang}} />
           <BasicPageLink page="cookies" label={m.planDuSite.cookieManagement} {...{lang}} />
           <BasicPageLink page="conditionsGeneralesUtilisation" label={m.planDuSite.generalConditions} {...{lang}} />
           <BasicPageLink page="accessibilite" label={m.planDuSite.accessibilityDeclaration} {...{lang}} />
           <BasicPageLink page="planDuSite" label={m.planDuSite.siteMap} {...{lang}} />
-          <BasicPageLink page="quiSommesNous" label={m.planDuSite.aboutUs} {...{lang}} />
-          <BasicPageLink page="commentCaMarche" label={m.planDuSite.howItWorks} {...{lang}} />
-          <BasicPageLink page="stats" label={m.planDuSite.statistics} {...{lang}} />
-          <BasicPageLink page="contact" label={m.planDuSite.contact} {...{lang}} />
+          <li>
+            <Link href={pagesDefs.consoGouvContact.url}>{m.planDuSite.contact}</Link>
+          </li>
           <BasicPageLink page="delaiRetractation" label={m.planDuSite.calcRetractionDelay} {...{lang}} />
           <BasicPageLink page="litige" label={m.planDuSite.resolutionTips} {...{lang}} />
           <BasicPageLink page="litigeTelecom" label={m.planDuSite.telecomResolutionTips} {...{lang}} />

@@ -61,6 +61,12 @@ export const internalPageDefs = {
 }
 
 const externalPageDefs = {
+  // Portail conso.gouv.fr (SC-70). Avec « www » : l'adresse sans « www » ne sert pas le HTTPS
+  // (la connexion est coupée), elle ne fait que rediriger en HTTP vers https://www.conso.gouv.fr
+  consoGouv: pageExternal('https://www.conso.gouv.fr'),
+  consoGouvAide: pageExternal('https://www.conso.gouv.fr/menu-principal/aide-aux-consommateurs/'),
+  // Formulaire provisoire, en attente de l'adresse définitive
+  consoGouvContact: pageExternal('https://www.conso.gouv.fr/menu-principal/test-formulaire-de-contact/'),
   centreAide: pageExternal('https://aide.signal.conso.gouv.fr'),
   espaceProWelcome: pageExternal(appConfig.dashboardBaseUrl),
   espaceProConnexion: pageExternal(appConfig.dashboardBaseUrl + '/connexion'),
