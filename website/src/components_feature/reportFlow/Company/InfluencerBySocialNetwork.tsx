@@ -173,7 +173,7 @@ export function InfluencerBySocialNetwork({onSubmit}: {onSubmit: (result: Result
                     <div className="flex-col">
                       <Alert
                         title={''}
-                        description={m.influencerUnknownDesc(socialNetwork)}
+                        description={m.influencerUnknownDesc(m.SocialNetwork[socialNetwork])}
                         severity="warning"
                         className="text-base font-normal mb-8"
                       />

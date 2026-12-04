@@ -189,12 +189,12 @@ function FollowUs() {
                 </li>
                 <li>
                   <Link
-                    className="fr-btn--twitter fr-btn"
-                    href="https://twitter.com/SignalConso"
+                    className="fr-btn--twitter-x fr-btn"
+                    href="https://x.com/SignalConso"
                     target="_blank"
                     title={m.footer.twitterTitle}
                   >
-                    twitter
+                    X
                   </Link>
                 </li>
                 <li>
