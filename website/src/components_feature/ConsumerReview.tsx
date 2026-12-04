@@ -10,7 +10,7 @@ import {useEffect, useId, useMemo, useState} from 'react'
 import {FieldError, UseFormRegisterReturn, useForm} from 'react-hook-form'
 import FacebookShareButton from '../components_feature/reviews/FacebookShareButton'
 import ServicePublicShareButton from '../components_feature/reviews/ServicePublicShareButton'
-import TwitterShareButton from '../components_feature/reviews/TwitterShareButton'
+import XShareButton from '../components_feature/reviews/XShareButton'
 import {useApiClients} from '../context/ApiClientsContext'
 import {ResponseConsumerReview, ResponseConsumerReviewExists, ResponseEvaluation} from '../core/Events'
 import {useToastError} from '../hooks/useToastError'
@@ -133,7 +133,7 @@ function ReviewPage({
             {evaluation === ResponseEvaluation.Positive || (
               <>
                 <FacebookShareButton {...{step: reviewKind}} />
-                <TwitterShareButton {...{step: reviewKind}} />
+                <XShareButton {...{step: reviewKind}} />
               </>
             )}
             <ServicePublicShareButton {...{step: reviewKind}} />
