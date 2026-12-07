@@ -1,30 +1,19 @@
 'use client'
 
 import {appConfig} from '@/core/appConfig'
-import {AppLangs} from '@/i18n/localization/AppLangs'
 import Header from '@codegouvfr/react-dsfr/Header'
-import {usePathname} from 'next/navigation'
 import {useEffect} from 'react'
 import {pagesDefs} from '../core/pagesDefinitions'
 import {useI18n} from '../i18n/I18n'
-import buildMenuLink from '../utils/menuLinks'
-import {urlServicePublicPlus} from './ScFooter'
 import {SwitchLang} from './SwitchLang'
 
-function buildSubmenu(text: string, menuLinks: ReturnType<typeof buildMenuLink>[]) {
-  return {
-    text,
-    isActive: menuLinks.some(_ => _.isActive),
-    menuLinks,
-  }
-}
-
 export function ScHeader() {
-  const pathName = usePathname() ?? ''
-  const {m, currentLang} = useI18n()
+  const {m} = useI18n()
 
   useEffect(() => {
-    const logoLink = document.querySelector('.fr-header__logo a')
+    // Avec un serviceTitle, react-dsfr ne met plus de lien sur le logo : c'est le lien du nom du service
+    // qui couvre toute la zone (classe fr-enlarge-link), il porte donc le libellé d'accessibilité
+    const logoLink = document.querySelector('.fr-header__service a')
     if (logoLink) {
       // accessibility audit asked for this
       logoLink.setAttribute('aria-label', m.header.logoLinkLabel)
@@ -45,16 +34,20 @@ export function ScHeader() {
         }
         homeLinkProps={
           {
-            href: `/${currentLang}`,
+            // SC-70 : le logo République Française et le nom du service mènent au portail conso.gouv.fr
+            href: pagesDefs.consoGouv.url,
+            // react-dsfr ouvre les liens externes dans un nouvel onglet par défaut : on veut une redirection (même onglet)
+            target: '_self',
             // The accessibility audit told us not to put a title attribute here
             // The types ask for it but it still works without it
           } as any
         }
-        operatorLogo={{
-          alt: m.header.homeLinkTitle,
-          imgUrl: '/image/logo-signalconso_145_61.png',
-          orientation: 'horizontal',
-        }}
+        serviceTitle={
+          <>
+            Conso.gouv.<em>fr</em>
+          </>
+        }
+        serviceTagline={m.header.consoGouvTagline}
         quickAccessItems={[
           {
             iconId: 'fr-icon-briefcase-line',
@@ -66,35 +59,16 @@ export function ScHeader() {
           },
           <SwitchLang key={'switchLang'} />,
         ]}
-        // serviceTitle="SignalConso"
-        // serviceTagline="un service public pour les consommateurs"
+        // SC-70 : seule l'entrée « Aide » subsiste, elle mène à l'aide du portail conso.gouv.fr
         navigation={[
-          buildMenuLink(currentLang, pathName, pagesDefs.index.url, m.header.indexLinkTitle),
-          buildMenuLink(currentLang, pathName, pagesDefs.commentCaMarche.url, m.header.commentCaMarcheLinkTitle),
           {
             isActive: false,
             linkProps: {
-              href: pagesDefs.centreAide.url,
+              href: pagesDefs.consoGouvAide.url,
               target: '_blank',
             },
             text: m.header.centreAideLinkTitle,
           },
-          buildSubmenu(m.header.voirAussiTitle, [
-            buildMenuLink(currentLang, pathName, pagesDefs.quiSommesNous.url, m.header.quiSommesNousLinkTitle),
-            ...(pagesDefs.stats.hasEnglishVersion || currentLang === AppLangs.fr
-              ? [buildMenuLink(currentLang, pathName, pagesDefs.stats.url, m.header.statsLinkTitle)]
-              : []),
-            buildMenuLink(currentLang, pathName, pagesDefs.contact.url, m.header.contactLinkTitle),
-            {
-              isActive: false,
-              linkProps: {
-                href: urlServicePublicPlus,
-                target: '_blank',
-              },
-              text: m.header.servicePublicPlusLinkTitle,
-            },
-            buildMenuLink(currentLang, pathName, pagesDefs.actualites.url, m.header.actualitesLinkTitle),
-          ]),
         ]}
       />
       <EnvMarker />

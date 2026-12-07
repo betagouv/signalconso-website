@@ -3,6 +3,8 @@ import {NextResponse} from 'next/server'
 import Negotiator from 'negotiator'
 import {AppLangs, getSupportedLang} from './i18n/localization/AppLangs'
 import {match} from '@formatjs/intl-localematcher'
+import {shouldRedirectHomeToConsoGouv} from './core/homeRedirect'
+import {pagesDefs} from './core/pagesDefinitions'
 
 // Order is important for lang selection below, first is preferred lang
 let supportedLang = [AppLangs.fr, AppLangs.en]
@@ -10,6 +12,12 @@ let supportedLang = [AppLangs.fr, AppLangs.en]
 export function middleware(request: any) {
   // Check if there is any supported locale in the pathname
   const pathname = request.nextUrl.pathname
+  // SC-70 : l'accueil de l'ancien site redirige (302, temporaire) vers conso.gouv.fr.
+  // Interrupteur : variable d'environnement serveur REDIRECT_HOME_TO_CONSO_GOUV (lue à chaque requête, volontairement
+  // sans préfixe NEXT_PUBLIC_ : elle ne concerne pas le code navigateur)
+  if (shouldRedirectHomeToConsoGouv(pathname, process.env.REDIRECT_HOME_TO_CONSO_GOUV)) {
+    return NextResponse.redirect(pagesDefs.consoGouv.url, 302)
+  }
   const pathIsMissingSupportedLang = supportedLang.every(lang => !pathname.startsWith(`/${lang}/`) && pathname !== `/${lang}`)
   const currentPathLang = pathname!.toLowerCase().split('/')[1]
   const currentCookieLang: string | undefined = request.cookies.get('NEXT_LANG')?.value

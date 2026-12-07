@@ -709,11 +709,8 @@ export const fr = {
         "Les marques, logos, signes et tout autre contenu de l'interface en ligne font l'objet d'une protection par le Code de la propriété intellectuelle et plus particulièrement par le droit d'auteur.",
     },
     footer: {
-      text1:
-        'SignalConso est un service public gratuit pour permettre aux consommateurs de signaler les problèmes rencontrés avec les entreprises. Faites un signalement, résolvez votre problème, ou obtenez des informations sur vos droits.',
-      text2: 'Il est édité par la ',
-      dgccrfLink: 'Direction Générale de la Concurrence, de la Consommation et de la Répression des Fraudes',
-      homeLinkTitle: "DGCCRF (Allez à l'accueil)",
+      consoGouvText:
+        "Conso.gouv est un service gratuit qui accompagne les consommateurs dans leurs démarches : faire une réclamation auprès d'une entreprise, signaler un problème ou poser une question à la DGCCRF (Direction générale de la concurrence, de la consommation et de la répression des fraudes).",
       connexionLinkTitle: 'Espace DGCCRF',
       privacyTitle: 'Suivi et vie privée',
       cookiesTitle: 'Gestion des cookies',
@@ -728,8 +725,8 @@ export const fr = {
       linkedinTitle: 'Retrouvez la répression des fraudes sur LinkedIn - nouvelle fenêtre',
     },
     header: {
-      logoLinkLabel: "SignalConso - République Française (Allez à l'accueil)",
-      homeLinkTitle: "SignalConso (Allez à l'accueil)",
+      logoLinkLabel: "Conso.gouv.fr - République Française (Allez à l'accueil)",
+      consoGouvTagline: 'Le portail dédié à l’information et à la protection des consommateurs',
       connexionLinkTitle: 'Espace professionnel',
       indexLinkTitle: 'Faire un signalement',
       commentCaMarcheLinkTitle: 'Comment ça marche ?',
