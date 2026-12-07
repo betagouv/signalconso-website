@@ -19,7 +19,7 @@ export const LinkBackToHome = ({isWebView, lang}: {isWebView: boolean; lang: App
           {m.backToHome}
         </Button>
       ) : (
-        <Button linkProps={{href: pagesDefs.index.url}} {...buttonProps}>
+        <Button linkProps={{href: pagesDefs.consoGouv.url, target: '_self'}} {...buttonProps}>
           {m.backToHome}
         </Button>
       )}
