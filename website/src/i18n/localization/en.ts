@@ -196,8 +196,9 @@ export const en = {
       dureeConservationMatomo3: '30 minutes',
       mieuxServirContenu:
         'In order to improve the SignalConso user experience, we use cookies to measure and track our visitors.',
-      donneesCollecteesContenu:
+      donneesCollecteesContenu1:
         'The data we collect only provides anonymised visitor statistics (e.g. number of pages viewed, number of visits, frequency of visits, etc.).',
+      donneesCollecteesContenu2: 'The collected data is kept for a maximum of 25 months.',
       outilEulerian:
         'We use Eulieran to measure visitor numbers. The French Data Protection Authority (CNIL) granted an exemption for the Eulieran Web Analytics cookie, so user consent is not required',
       outilEulerianLink: 'learn more',
@@ -487,6 +488,8 @@ export const en = {
     suiviEtViePrivee: {
       suiviAudienceViePrivee: 'Visitor analytics and privacy',
       donneesPersonnellesTitre: 'Personal data',
+      donneesPersonnelles0:
+        'An artificial intelligence summarises and classifies complaints by importance to help agents handle them. It makes no decisions: an agent always decides.',
       donneesPersonnelles1:
         'Information that is collected from the SignalConso form is stored by SignalConso (DGCCRF) on a computer-readable file to enable correction by staff and allow DGCCRF to follow up on reports for audit purposes. Consumers can also use the SignalConso form to send a complaint to the RéponseConso service.',
       donneesPersonnelles2:
@@ -498,12 +501,8 @@ export const en = {
       donneesPersonnelles5:
         'In particular, email addresses may be used by SignalConso (specifically, software and applications, including websites, sections of websites and mobile apps) to notify the consumer of any updates regarding a report (notification system).',
       donneesPersonnelles6:
-        'When the consumer receives the answer to the question posed to RéponseConso, an e-mail message is automatically sent to them to take their experience into account, redirecting them to an online form hosted by the company Eval&Go. The link used to contribute to the RéponseConso evaluation corresponds to a unique and anonymous link in the questionnaire, which therefore does not allow the person who took part to be identified.',
-      donneesPersonnelles7:
-        'This processing is necessary for the purposes of the legitimate interests pursued by the DGCCRF to improve its service and does not present a risk for the interests, freedoms and fundamental rights of the data subject.',
-      donneesPersonnelles8:
         'Details regarding a report (i.e. the statement and any attachments) are kept by DGCCRF for five years for the purpose of investigation, surveys and any consequences thereof.',
-      donneesPersonnelles9:
+      donneesPersonnelles7:
         "As part of our commitment to transparency and respect for consumer privacy, we would like to inform you that the data collected when reporting dangerous products is transmitted to ANSES (Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail) as part of their public service mission. This transmission is carried out in accordance with the laws and regulations in force, and is strictly supervised to guarantee the protection of your rights and privacy.",
       declarationsObjetRetraitement:
         'DGCCRF, as operator of the online service, undertakes not to make use of any personal information shared by the user for commercial purposes. Statements may be reprocessed by the authority for statistical purposes as part of its remit. Information contained on SignalConso does not include personal or nominative data and is provided free of charge without restriction on the online service ',
@@ -522,9 +521,8 @@ export const en = {
       exercerDroitsQuestionTraitement:
         'To exercise your rights, or if you have any queries about how your personal data is processed, you can contact the DGCCRF data protection officer:',
       voiePostale: 'By post:',
-      referentProtectionDonnees1: 'Le référent protection des données – DGCCRF – Bureau 2D',
-      referentProtectionDonnees2: '59 boulevard Vincent Auriol',
-      referentProtectionDonnees3: '75703 Paris Cedex 13.',
+      referentProtectionDonnees1: 'The data protection officer',
+      referentProtectionDonnees2: 'DGCCRF, 59 boulevard Vincent Auriol, 75703 Paris Cedex 13.',
       voieElectronique: 'By email:',
       droitLimitationTraitement1: 'You also have a right to limit the processing of your data. Consult the online interface ',
       droitLimitationTraitement2: ' for more information on your rights.',
@@ -626,7 +624,9 @@ export const en = {
       signalConsoTitle: 'What can the SignalConso online service be used for?',
       signalConsoDescriptionPart1:
         "SignalConso's online service allows consumers to learn more about consumer law and their rights, as well as report an issue with a company.",
-      signalConsoDescriptionPart2: 'It is not the type of service to be called on in an emergency requiring first responders. ',
+      signalConsoDescriptionPart2:
+        "To learn about your rights, visit Conso.gouv.<em>fr</em>, <a href='https://www.servicepublic.gouv.fr/particuliers/vosdroits/N19803'>https://www.servicepublic.gouv.fr/particuliers/vosdroits/N19803</a> and <a href='https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire'>https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire</a>.",
+      signalConsoDescriptionPart3: 'It is not the type of service to be called on in an emergency requiring first responders. ',
       appelUrgence: 'For that, you should call 112.',
       servicePayantTitle: 'Is SignalConso a paid service?',
       servicePayantDescription: 'Our online service is available free of charge for all users with internet access.',
@@ -652,8 +652,10 @@ export const en = {
       risqueDenonciationDescription2:
         'Misuse of the online service for the purpose of making false statements shall result in prosecution.',
       traitementSignalementsAbusifsTitle: 'Wrongful or fraudulent reports',
-      traitementSignalementsAbusifsDescription:
-        'The right to recourse online does not apply to communications made through misuse, by virtue of their volume, their repetitive or systematic nature, or communications that could undermine the security of computer systems or cause harm to an individual or legal entity (e.g. death threats, insults). In view of this, users who make repeated reports with the potential to cause disruption to the service, or that might overload the systems and resources used to deliver the service, could have their user accounts blocked.',
+      traitementSignalementsAbusifsDescription1:
+        'The right to recourse online does not apply to communications made through misuse, by virtue of their volume, their repetitive or systematic nature, or communications that could undermine the security of computer systems or cause harm to an individual or legal entity (e.g. death threats, insults).',
+      traitementSignalementsAbusifsDescription2:
+        'Users who make repeated reports with the potential to cause disruption to the service, or that might overload the systems and resources used to deliver the service, could have their user accounts blocked.',
       mentionsLegalesTitle: 'Legal Notices',
       mentionsLegalesDescriptionPart1:
         'The SignalConso website, https://signal.conso.gouv.fr, is published by the Directorate General for Competition Policy, Consumer Affairs and Fraud Control (DGCCRF), 59 boulevard Vincent Auriol, 75013 Paris.',
@@ -693,10 +695,7 @@ export const en = {
       denonciationPunishment:
         'The misuse of the online reporting interface for false denunciations will result in legal proceedings.',
       mentionsLegalesTitle: 'Legal notices',
-      mentionsLegalesContent:
-        'The publication of the online interface https://signal.conso.gouv.fr is ensured by the General Directorate for Competition, Consumer Affairs and Fraud Control (DGCCRF), located at 59 Boulevard Vincent Auriol 75013 Paris.',
-      mentionsLegalesHebergeur:
-        'The host of the online interface https://signal.conso.gouv.fr is Clever Cloud whose registered office is located at 3 rue de l’Allier 44000 Nantes.',
+      mentionsLegalesContent: 'The legal notices (publisher, design and development, host) can be found in the Consumer tab.',
       proprieteIntellectuelleTitle: 'Intellectual property',
       proprieteIntellectuelleContent:
         'The trademarks, logos, signs and any other content of the online interface are protected by the Intellectual Property Code and more particularly by copyright.',
@@ -908,6 +907,7 @@ export const en = {
     login: 'Login',
     error: 'Error',
     email: 'Email',
+    courriel: 'Email',
     signin: 'Sign in',
     signup: 'Sign up',
     password: 'Password',

@@ -47,17 +47,17 @@ export const Cookies = ({params}: any) => {
             <td>{m.cookies.dureeConservationEulerian}</td>
           </tr>
           <tr>
-            <td>_Pk_id</td>
+            <td>_pk_id</td>
             <td>{m.cookies.finaliteMatomo}</td>
             <td>{m.cookies.dureeConservationMatomo1}</td>
           </tr>
           <tr>
-            <td>_Pk_ref</td>
+            <td>_pk_ref</td>
             <td>{m.cookies.finaliteMatomo}</td>
             <td>{m.cookies.dureeConservationMatomo2}</td>
           </tr>
           <tr>
-            <td>_Pk_session</td>
+            <td>_pk_session</td>
             <td>{m.cookies.finaliteMatomo}</td>
             <td>{m.cookies.dureeConservationMatomo3}</td>
           </tr>
@@ -70,7 +70,11 @@ export const Cookies = ({params}: any) => {
       </table>
       <br />
       <p>{m.cookies.mieuxServirContenu}</p>
-      <p>{m.cookies.donneesCollecteesContenu}</p>
+      <p>
+        {m.cookies.donneesCollecteesContenu1}
+        <br />
+        {m.cookies.donneesCollecteesContenu2}
+      </p>
       <p>
         {m.cookies.outilEulerian}(
         <Link target="_blank" href="https://www.cnil.fr/fr/cookies-solutions-pour-les-outils-de-mesure-daudience">
@@ -83,7 +87,7 @@ export const Cookies = ({params}: any) => {
       <p>{m.cookies.outilMatomo}</p>
       <p>{m.cookies.cookiesMatomo}</p>
       <p>
-        {m.cookies.renseignementsSuiviAudience}
+        <span dangerouslySetInnerHTML={{__html: m.cookies.renseignementsSuiviAudience}} />
         <Link href={pagesDefs.suiviEtViePrivee.urlRelative}>{m.cookies.renseignementsSuiviAudienceLink}</Link>
       </p>
       <h3 className="fr-h6">{m.cookies.accepterRefuserTitre}</h3>
@@ -91,36 +95,33 @@ export const Cookies = ({params}: any) => {
       <p>{m.cookies.parametrerNavigateurContenu2}</p>
       <ul>
         <li>
-          <Link
-            target="_blank"
-            href="https://support.microsoft.com/fr-fr/help/17442/windows-internet-explorer-delete-manage-cookies"
-          >
-            {m.cookies.internetExplorer}
-          </Link>
-          <p>{m.cookies.internetExplorerInstructions}</p>
+          <p>
+            <Link
+              target="_blank"
+              href="https://support.microsoft.com/fr-fr/edge/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use"
+            >
+              {m.cookies.edge}
+            </Link>
+          </p>
         </li>
         <li>
-          <Link target="_blank" href="https://privacy.microsoft.com/fr-FR/windows-10-microsoft-edge-and-privacy">
-            {m.cookies.edge}
-          </Link>
+          <p>
+            <Link target="_blank" href="https://support.google.com/chrome/answer/95647?hl=fr">
+              {m.cookies.chrome}
+            </Link>
+          </p>
         </li>
         <li>
-          <Link target="_blank" href="https://support.google.com/chrome/answer/95647?hl=fr">
-            {m.cookies.chrome}
-          </Link>
-          <p>{m.cookies.chromeInstructions}</p>
+          <p>
+            <Link href="https://support.mozilla.org/fr/kb/activer-desactiver-cookies-preferences">{m.cookies.firefox}</Link>
+          </p>
         </li>
         <li>
-          <Link href="https://support.mozilla.org/fr/kb/empecher-sites-enregistrer-preferences?esab=a&s=blocking+cookies&r=2&as=s">
-            {m.cookies.firefox}
-          </Link>
-          <p>{m.cookies.firefoxInstructions}</p>
-        </li>
-        <li>
-          <Link target="_blank" href="https://support.apple.com/fr-fr/guide/safari/sfri11471/mac">
-            {m.cookies.safari}
-          </Link>
-          <p>{m.cookies.safariInstructions}</p>
+          <p>
+            <Link target="_blank" href="https://support.apple.com/fr-fr/guide/safari/sfri11471/mac">
+              {m.cookies.safari}
+            </Link>
+          </p>
         </li>
       </ul>
       <p>

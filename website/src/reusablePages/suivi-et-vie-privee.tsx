@@ -24,9 +24,11 @@ export const SuiviEtViePrivee = ({params}: any) => {
       <h1>{m.suiviEtViePrivee.suiviAudienceViePrivee}</h1>
       <h2 className="fr-h4">{m.suiviEtViePrivee.donneesPersonnellesTitre}</h2>
       <p>
-        {m.suiviEtViePrivee.donneesPersonnelles1}
+        {m.suiviEtViePrivee.donneesPersonnelles0}
         <br />
-        {m.suiviEtViePrivee.donneesPersonnelles2}
+        <span dangerouslySetInnerHTML={{__html: m.suiviEtViePrivee.donneesPersonnelles1}} />
+        <br />
+        <span dangerouslySetInnerHTML={{__html: m.suiviEtViePrivee.donneesPersonnelles2}} />
         <br />
         {m.suiviEtViePrivee.donneesPersonnelles3}
         <br />
@@ -37,10 +39,6 @@ export const SuiviEtViePrivee = ({params}: any) => {
         {m.suiviEtViePrivee.donneesPersonnelles6}
         <br />
         {m.suiviEtViePrivee.donneesPersonnelles7}
-        <br />
-        {m.suiviEtViePrivee.donneesPersonnelles8}
-        <br />
-        {m.suiviEtViePrivee.donneesPersonnelles9}
       </p>
       <p>
         {m.suiviEtViePrivee.declarationsObjetRetraitement}
@@ -55,6 +53,7 @@ export const SuiviEtViePrivee = ({params}: any) => {
           href="mailto:support@signal.conso.gouv.fr"
           title="support@signal.conso.gouv.fr (ouverture de la messagerie par défaut)"
         >
+          {/* FIXME Remplacer le mail par un formulaire */}
           {m.suiviEtViePrivee.parEmail}
         </a>
       </p>
@@ -68,7 +67,7 @@ export const SuiviEtViePrivee = ({params}: any) => {
 
       <h2 className="fr-h4">{m.suiviEtViePrivee.enqueteSatisfaction}</h2>
       <p>
-        {m.suiviEtViePrivee.enqueteSatisfaction1}{' '}
+        <span dangerouslySetInnerHTML={{__html: m.suiviEtViePrivee.enqueteSatisfaction1}} />{' '}
         <a href={`/${params.lang}${internalPageDefs.consentementEnqueteSatisfaction.url}`} rel="noreferrer">
           {m.suiviEtViePrivee.enqueteSatisfaction2bis}
         </a>
@@ -81,6 +80,7 @@ export const SuiviEtViePrivee = ({params}: any) => {
       <p>{m.suiviEtViePrivee.conformementRGPD}</p>
       <p>
         {m.suiviEtViePrivee.utilisateurDroitAccesEmail}
+        {/* FIXME Remplacer le mail par un formulaire */}
         <a href="mailto:support@signal.conso.gouv.fr">support@signal.conso.gouv.fr</a>.
       </p>
       <p>{m.suiviEtViePrivee.exercerDroitsQuestionTraitement}</p>
@@ -92,8 +92,6 @@ export const SuiviEtViePrivee = ({params}: any) => {
             {m.suiviEtViePrivee.referentProtectionDonnees1}
             <br />
             {m.suiviEtViePrivee.referentProtectionDonnees2}
-            <br />
-            {m.suiviEtViePrivee.referentProtectionDonnees3}
           </cite>
         </li>
         <li>
@@ -128,7 +126,7 @@ export const SuiviEtViePrivee = ({params}: any) => {
         src={`https://stats.beta.gouv.fr/index.php?module=CoreAdminHome&action=optOut&language=${params.lang}&backgroundColor=&fontColor=#212529&fontSize=16px&fontFamily=Source%20Sans%20Pro`}
       />
       <p>
-        {m.suiviEtViePrivee.plusInfosGestionCookies}{' '}
+        <span dangerouslySetInnerHTML={{__html: m.suiviEtViePrivee.plusInfosGestionCookies}} />{' '}
         <Link href={pagesDefs.cookies.urlRelative}>{m.suiviEtViePrivee.gestionCookies}</Link>
       </p>
     </ContentPageContainer>

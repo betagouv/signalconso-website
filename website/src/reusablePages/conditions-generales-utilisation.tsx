@@ -57,9 +57,11 @@ function ConditionsGeneralesUtilisationConso(params: any) {
       <p>{m.conditionsgeneralesconso.description}</p>
       <h2 className="fr-h4">{m.conditionsgeneralesconso.signalConsoTitle}</h2>
       <p>
-        {m.conditionsgeneralesconso.signalConsoDescriptionPart1}
+        <span dangerouslySetInnerHTML={{__html: m.conditionsgeneralesconso.signalConsoDescriptionPart1}} />
         <br />
-        {m.conditionsgeneralesconso.signalConsoDescriptionPart2}
+        <span dangerouslySetInnerHTML={{__html: m.conditionsgeneralesconso.signalConsoDescriptionPart2}} />
+        <br />
+        {m.conditionsgeneralesconso.signalConsoDescriptionPart3}
         <b>{m.conditionsgeneralesconso.appelUrgence}</b>
       </p>
       <h2 className="fr-h4">{m.conditionsgeneralesconso.servicePayantTitle}</h2>
@@ -77,7 +79,7 @@ function ConditionsGeneralesUtilisationConso(params: any) {
       <p>
         {m.conditionsgeneralesconso.anonymatDescriptionPart1}
         <br />
-        {m.conditionsgeneralesconso.anonymatDescriptionPart2}
+        <span dangerouslySetInnerHTML={{__html: m.conditionsgeneralesconso.anonymatDescriptionPart2}} />
       </p>
       <h2 className="fr-h4">{m.conditionsgeneralesconso.suiviDossierTitle}</h2>
       <p>{m.conditionsgeneralesconso.suiviDossierDescription}</p>
@@ -88,11 +90,15 @@ function ConditionsGeneralesUtilisationConso(params: any) {
         {m.conditionsgeneralesconso.risqueDenonciationDescription2}
       </p>
       <h2 className="fr-h4">{m.conditionsgeneralesconso.traitementSignalementsAbusifsTitle}</h2>
-      <p>{m.conditionsgeneralesconso.traitementSignalementsAbusifsDescription}</p>
+      <p>
+        {m.conditionsgeneralesconso.traitementSignalementsAbusifsDescription1}
+        <br />
+        {m.conditionsgeneralesconso.traitementSignalementsAbusifsDescription2}
+      </p>
       <h2 className="fr-h4">{m.conditionsgeneralesconso.mentionsLegalesTitle}</h2>
       <p>
         {m.conditionsgeneralesconso.mentionsLegalesDescriptionPart1}
-        <br />
+        <br /> {/*FIXME Coordonnées à ajouter.*/}
         {m.conditionsgeneralesconso.mentionsLegalesDescriptionPart2}
       </p>
       <h2 className="fr-h4">{m.conditionsgeneralesconso.proprieteIntellectuelleTitle}</h2>
@@ -155,11 +161,7 @@ function ConditionsGeneralesUtilisationPro(params: any) {
       </p>
 
       <h2 className="fr-h4">{m.conditionsGeneralesUtilisationPro.mentionsLegalesTitle}</h2>
-      <p>
-        {m.conditionsGeneralesUtilisationPro.mentionsLegalesContent}
-        <br />
-        {m.conditionsGeneralesUtilisationPro.mentionsLegalesHebergeur}
-      </p>
+      <p>{m.conditionsGeneralesUtilisationPro.mentionsLegalesContent}</p>
 
       <h2 className="fr-h4">{m.conditionsGeneralesUtilisationPro.proprieteIntellectuelleTitle}</h2>
       <p>{m.conditionsGeneralesUtilisationPro.proprieteIntellectuelleContent}</p>
