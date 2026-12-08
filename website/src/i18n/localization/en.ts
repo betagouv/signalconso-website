@@ -512,7 +512,7 @@ export const en = {
       parEmail: 'by email.',
       consultezInterfaceCnil1: 'Visit ',
       consultezInterfaceCnil2:
-        ' for more information about your data rights. If, after contacting us, you believe that your data protection rights have not been respected, you can submit a complaint to the French Data Protection Authority (CNIL).',
+        "'s website for more information about your data rights. If, after contacting us, you believe that your data protection rights have not been respected, you can submit a complaint to the French Data Protection Authority (CNIL).",
       droitAccesDonnees: 'Right of access to data',
       conformementRGPD:
         'In accordance with Regulation (EU) 2016/679 of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (GDPR) and the French Data Protection Act 78-17 of 6 January 1978, as amended, on data protection, computer records and privacy, persons concerned by this personal data processing action may access, rectify, or request the erasure of, their personal data.',

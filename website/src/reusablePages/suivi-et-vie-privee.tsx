@@ -102,7 +102,7 @@ export const SuiviEtViePrivee = ({params}: any) => {
       <p>
         {m.suiviEtViePrivee.droitLimitationTraitement1}
         <a target="_blank" rel="noreferrer" href={`https://www.cnil.fr/${params.lang}`}>
-          https://www.cnil.fr
+          CNIL
         </a>
         {m.suiviEtViePrivee.droitLimitationTraitement2}
       </p>
