@@ -500,7 +500,7 @@ export const fr = {
       donneesPersonnelles2:
         'Les questions posées à la DGCCRF sur Conso.gouv.<em>fr</em> sont analysées pour fournir une réponse adaptée et simple, conforme à la mission de service public de la DGCCRF : la protection des consommateurs.  ',
       donneesPersonnelles3:
-        'La base légale de ces traitements est la mission de service public de la DGCCRF., habilitée à contrôler et sanctionner les manquements relatifs au code de la consommation et au code de commerce (articles L. 511-3 du code de la consommation et L. 450-1 du code de commerce).',
+        'La base légale de ces traitements est la mission de service public de la DGCCRF, habilitée à contrôler et sanctionner les manquements relatifs au code de la consommation et au code de commerce (articles L. 511-3 du code de la consommation et L. 450-1 du code de commerce).',
       donneesPersonnelles4:
         'Les informations demandées lors du dépôt de la réclamation sont nécessaires pour traiter les réclamations',
       donneesPersonnelles5:
@@ -510,12 +510,12 @@ export const fr = {
       donneesPersonnelles7:
         "Dans le cadre de notre engagement de transparence et de respect de la vie privée des consommateurs, nous tenons à vous informer que, les données collectées lors d'une réclamation sur un produit dangereux sont transmises à l’ANSES (Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail) dans le cadre de sa mission de service public. Cette transmission respecte les lois et réglementations en vigueur. Elle est strictement encadrée pour protéger vos droits et votre vie privée.",
       declarationsObjetRetraitement:
-        "La DGCCRF, en sa qualité d’exploitant du site, s'engage à n'opérer aucune commercialisation des informations personnelles transmises par l'usager, Les déclarations peuvent faire l’objet d'un retraitement statistique par l’administration dans le cadre de ses missions. Les informations présentes sur le site public ne comportent pas de données nominatives et sont mises à disposition de manière libre et gratuite sur le site ",
+        "La DGCCRF, en sa qualité d’exploitant du site, s'engage à n'opérer aucune commercialisation des informations personnelles transmises par l'usager. Les déclarations peuvent faire l’objet d'un retraitement statistique par l’administration dans le cadre de ses missions. Les informations présentes sur le site public ne comportent pas de données nominatives et sont mises à disposition de manière libre et gratuite sur le site ",
       aFrequenceReguliere: 'à fréquence régulière.',
       utilisateurDroitAcces:
         "L’utilisateur dispose d'un droit d'accès, de rectification, de suppression et d'opposition de ses données personnelles sur simple demande ",
       parEmail: 'par email.',
-      consultezInterfaceCnil1: 'Consultez le site ',
+      consultezInterfaceCnil1: 'Consultez le site de la ',
       consultezInterfaceCnil2:
         ' pour plus d’informations sur vos droits. Si vous estimez, après nous avoir contactés, que vos droits « Informatique et Libertés » ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL.',
       droitAccesDonnees: "Droit d'accès aux données",
@@ -630,7 +630,7 @@ export const fr = {
       signalConsoDescriptionPart1:
         'Le site signal.conso.gouv.fr permet aux consommateurs de faire une réclamation à une entreprise. Vous accédez à signal.conso.gouv.fr depuis Conso.gouv.<em>fr</em>.',
       signalConsoDescriptionPart2:
-        "Pour connaître vos droits, consultez Conso.gouv.<em>fr</em>, <a href='https://www.servicepublic.gouv.fr/particuliers/vosdroits/N19803'>https://www.servicepublic.gouv.fr/particuliers/vosdroits/N19803</a> et <a href='https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire'>https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire</a>.",
+        "Pour connaître vos droits, consultez Conso.gouv.<em>fr</em>, <a href='https://www.service-public.gouv.fr/particuliers/vosdroits/N19803' target='_blank'>https://www.service-public.gouv.fr/particuliers/vosdroits/N19803</a> et <a href='https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire' target='_blank'>https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire</a>.",
       signalConsoDescriptionPart3:
         "Il ne doit en aucun cas s'agir d'une urgence nécessitant l'intervention des services de secours. ",
       appelUrgence: 'Dans ce cas, il faut appeler le « 112 ».',
