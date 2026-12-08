@@ -60,9 +60,9 @@ export function SurveyRemoveConsentPage() {
       ) : (
         <form onSubmit={handleSubmit(onSubmit)}>
           <h2 className="fr-h6">{m.removeConsent.removeConsentFromSurvey}</h2>
-          <p>Remplissez le formulaire ci-dessous pour retirer votre consentement.</p>
+          <p>Saisissez votre courriel pour retirer votre consentement.</p>
           <ScTextInput
-            label={<WithIcon icon="fr-icon-mail-line mb-2">{m.email}</WithIcon>}
+            label={<WithIcon icon="fr-icon-mail-line mb-2">{m.courriel}</WithIcon>}
             autocomplete="email"
             placeholder={m.removeConsent.emailDesc}
             // type="email"
