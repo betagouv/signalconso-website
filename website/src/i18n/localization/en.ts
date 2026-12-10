@@ -167,22 +167,20 @@ export const en = {
     },
     cookies: {
       gestionTitre: 'Cookie management',
-      banniereTitre: "Why doesn't this website have a cookie consent banner?",
-      banniereContenu:
-        'That’s right, you didn’t have to click on a bar that covers half the page to say that you agree to use cookies – if you even know what they are!',
+      banniereTitre: 'Why doesn’t this website display a cookie consent banner?',
+      banniereContenu: 'This website does not display a banner: the cookies used are exempt from consent.',
       respectLoiContenu:
-        'This applies to all websites and gouv.fr is no different. We act within the law, which in this case exempts certain analytics tools with the appropriate privacy settings from requiring user consent.',
-      cookiesTechniquesTitre: 'Technical cookies allow us to:',
-      cookiesTechniquesContenu:
-        'Collect anonymised data on visitors to our online service (software and applications, including websites, sections of websites and mobile apps) in order to gauge the relevance of content and pinpoint any issues with the browsing experience.',
+        'The law exempts certain audience measurement tools from prior consent, provided they are configured to respect privacy. We comply with this rule.',
+      cookiesTechniques:
+        'Audience measurement cookies that are exempt from consent allow us to obtain anonymous statistics on visits to the website, in order to analyse its content and detect any browsing issues.',
       definitionTitre: 'Cookies',
       definition:
-        'Cookies are small text files stored by the browser of your computer, tablet or smartphone. When you visit SignalConso, the cookie stored on your computer is used to save the items of user data described below to improve the browsing experience and enable certain features.',
-      natureTitre: 'Types of cookies installed on SignalConso:',
+        'Definition: a cookie is a small text file stored by the browser of your computer, tablet or phone. When you visit the signal.conso.gouv.fr website, it keeps the data described below to make browsing easier and enable certain features.',
+      natureTitre: 'Types of cookies placed on the signal.conso.gouv.fr website:',
       natureContenu:
-        'To make it easier to browse the site, we only use technical cookies. Some cookies are essential and cannot be deleted without seriously impairing access to the online service and your browsing experience, while others can impair your use of the site.',
-      listeTitre: 'List of cookies that we install',
-      listeDescription: 'Analytics cookies (Eulerian/Matomo):',
+        'We only use cookies that are exempt from consent: audience measurement cookies and a technical cookie for the language. The language cookie is essential for browsing. Audience measurement cookies can be refused without affecting browsing.',
+      listeTitre: 'List of cookies placed',
+      listeDescription: 'Audience measurement cookies (Eulerian, Matomo):',
       nomCookie: 'Cookie name',
       finalite: 'Purpose',
       dureeConservation: 'Retention period',
@@ -190,48 +188,40 @@ export const en = {
       dureeConservationEulerian: '13 months',
       finaliteMatomo: 'Matomo',
       finaliteSC: 'Selected language',
-      dureeConservationLang: 'infinite',
+      dureeConservationLang: 'Session (deleted when the browser is closed)',
       dureeConservationMatomo1: '13 months',
       dureeConservationMatomo2: '6 months',
       dureeConservationMatomo3: '30 minutes',
       mieuxServirContenu:
-        'In order to improve the SignalConso user experience, we use cookies to measure and track our visitors.',
+        'In order to serve you better and improve the user experience on our website, we measure its audience using a solution based on cookies.',
       donneesCollecteesContenu1:
-        'The data we collect only provides anonymised visitor statistics (e.g. number of pages viewed, number of visits, frequency of visits, etc.).',
+        'The collected data only provides anonymous visit statistics (number of pages viewed, number of visits, frequency of return visits, etc.).',
       donneesCollecteesContenu2: 'The collected data is kept for a maximum of 25 months.',
       outilEulerian:
-        'We use Eulieran to measure visitor numbers. The French Data Protection Authority (CNIL) granted an exemption for the Eulieran Web Analytics cookie, so user consent is not required',
+        'We use the Eulerian audience measurement tool. This tool is configured in accordance with the CNIL guidelines on audience measurement cookies exempt from consent ',
       outilEulerianLink: 'learn more',
       anonymisation:
-        'SignalConso does not make use of any personal data that it collects. For example, your IP address is made anonymous before being recorded. This means that your identity cannot be linked with any visits you make to SignalConso.',
+        'No personal data is used by the signal.conso.gouv.fr website. Your IP address, for example, is anonymised before being recorded. It is therefore impossible to link your visits to this website to you personally.',
       cookiesEulerian:
-        'Eulerian uses cookies named etuix. These are stored for 13 months, are not transferred to third parties, or used for other purposes.',
+        'The cookie used by Eulerian is called etuix. It is kept for 13 months. It is not transferred to third parties or used for other purposes.',
       outilMatomo:
-        'Matomo, a similar analytics tool, is also used to store historical anonymised visitor data that has been collected since SignalConso was first launched.',
+        'The same applies to the Matomo audience measurement tool, which is used to keep the history of the anonymous visit statistics collected since the website was launched.',
       cookiesMatomo:
-        'For Matomo, the names of the cookies used are _pk_session, _pk_id, _pk_ref. They are stored for periods ranging from 30 minutes to 13 months, are not transferred to third parties, or used for other purposes.',
-      renseignementsSuiviAudience: 'For more details on how SignalConso protects your privacy, visit the ',
+        'The cookies used by Matomo are called _pk_session, _pk_id and _pk_ref. They are kept for between 30 minutes and 13 months. They are not transferred to third parties or used for other purposes.',
+      renseignementsSuiviAudience:
+        'For more information on privacy management on Conso.gouv.<em>fr</em>, you can also visit the ',
       renseignementsSuiviAudienceLink: 'visitor analytics and privacy section',
       accepterRefuserTitre: 'How to accept or refuse cookies:',
       parametrerNavigateurContenu1:
-        'You can configure their browser to delete cookies already installed on their device, be prompted to accept or reject the installation of individual types of cookies, or automatically accept or reject all cookies for some or all online services. However, refusing to install cookies may prevent some features from working properly.',
+        'You can configure your browser to delete cookies already installed on your device, to be asked to accept or refuse them on a case-by-case basis, or to accept or refuse them automatically, on some or all websites. However, refusing cookies may prevent some features of the website from working.',
       parametrerNavigateurContenu2:
-        'How cookies are configured varies depending on the browser you are using. Instructions on how to configure cookies on the most commonly used browsers are available via the links below:',
-      internetExplorer: 'Internet Explorer',
-      internetExplorerInstructions:
-        'In Internet Explorer, select Tools, then Internet Options. Under the General tab, below Browsing History, select Settings. Click on Display Files. Click on the Name column header to arrange all files into alphabetical order. Next, scroll through the list until you see files beginning with the "Cookie" prefix (all cookies have this prefix and usually include the name of the online interface that created the cookie). Select the cookie(s) that include(s) the name "incomplete" ("à compléter") and delete them. Close the window containing the list of files, then double-click OK to return to Internet Explorer.',
+        'Cookie management settings vary from one browser to another. Instructions for the most common browsers are available via the links below:',
       edge: 'Microsoft Edge',
       chrome: 'Google Chrome',
-      chromeInstructions:
-        'Open Google Chrome. In the browser toolbar, select More. Position your cursor over More Tools, then click on Clear Browsing Data. In the "Clear Browsing Data" window, check "Cookies and other site data" and "Cached images and files". Use the top menu to select the data file(s) you wish to delete. Select "All Time" to delete all files. Click on Clear Browsing Data.',
       firefox: 'Mozilla Firefox',
-      firefoxInstructions:
-        'Go to "Tools" and select the "Options" menu. In the window that appears, select "Privacy" and click on "Delete Selected Cookies". Locate the files containing the name "à compléter". Select and delete the files.',
       safari: 'Safari',
-      safariInstructions:
-        'In your browser, select Edit > Preferences. Click on Security. Click on Display Cookies. Select cookies containing "à compléter" in their name and click on Clear or Clear All. After deleting cookies, click on Finished.',
-      plusRenseignementsCNIL: 'For more information about cookies and how to configure your browser, visit ',
-      plusRenseignementsCNILLink: 'the French Data Protection Authority (CNIL) website.',
+      plusRenseignementsCNIL: 'For more information about cookies and how to configure your browser, you can also visit ',
+      plusRenseignementsCNILLink: 'the CNIL website',
     },
     appMobile: {
       pageTitle: 'SignalConso, now available as an app!',
@@ -488,59 +478,57 @@ export const en = {
     suiviEtViePrivee: {
       suiviAudienceViePrivee: 'Visitor analytics and privacy',
       donneesPersonnellesTitre: 'Personal data',
-      donneesPersonnelles0:
-        'An artificial intelligence summarises and classifies complaints by importance to help agents handle them. It makes no decisions: an agent always decides.',
       donneesPersonnelles1:
-        'Information that is collected from the SignalConso form is stored by SignalConso (DGCCRF) on a computer-readable file to enable correction by staff and allow DGCCRF to follow up on reports for audit purposes. Consumers can also use the SignalConso form to send a complaint to the RéponseConso service.',
+        'The information collected in the report form on the signal.conso.gouv.fr website is stored in a computer file by the Conso.gouv.<em>fr</em> team (DGCCRF). It allows professionals to correct their practices and the DGCCRF to follow up on reports for inspection purposes.',
       donneesPersonnelles2:
-        "The aim of RéponseConso is to analyze consumer requests made electronically via the SignalConso online platform, by telephone or by post, and provide them with a simple, appropriate response in line with the DGCCRF's public service mission of consumer protection.",
+        'Questions submitted to the DGCCRF on Conso.gouv.<em>fr</em> are analysed in order to provide a simple and appropriate answer, in line with the DGCCRF’s public service mission: consumer protection.',
       donneesPersonnelles3:
-        "The legal basis for processing is DGCCRF's public service remit, which includes checking and applying penalties for breaches of the Consumer Code and the Commercial Code (L511-3 of the Consumer Code and L450-1 of the Commercial Code).",
-      donneesPersonnelles4:
-        'The information we request when submitting a report is required to process the reports or to forward a complaint to the RéponseConso service.',
+        'The legal basis for this processing is the public service mission of the DGCCRF, which is authorised to inspect and penalise breaches of the Consumer Code and the Commercial Code (Article L. 511-3 of the Consumer Code and Article L. 450-1 of the Commercial Code).',
+      donneesPersonnelles4: 'The information requested when submitting a report is necessary to process reports.',
       donneesPersonnelles5:
-        'In particular, email addresses may be used by SignalConso (specifically, software and applications, including websites, sections of websites and mobile apps) to notify the consumer of any updates regarding a report (notification system).',
+        'In particular, the email address may be used by the website to inform the consumer of the follow-up of their report (notification system).',
       donneesPersonnelles6:
-        'Details regarding a report (i.e. the statement and any attachments) are kept by DGCCRF for five years for the purpose of investigation, surveys and any consequences thereof.',
+        'Information relating to the report (i.e. the statement and the attachments) is kept for 5 years by the DGCCRF for the purposes of investigations and any further action.',
       donneesPersonnelles7:
-        "As part of our commitment to transparency and respect for consumer privacy, we would like to inform you that the data collected when reporting dangerous products is transmitted to ANSES (Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail) as part of their public service mission. This transmission is carried out in accordance with the laws and regulations in force, and is strictly supervised to guarantee the protection of your rights and privacy.",
+        'As part of our commitment to transparency and respect for consumer privacy, we inform you that the data collected when reporting a dangerous product is transmitted to the DGAL (Directorate General for Food), as part of its public service mission. This transmission complies with the laws and regulations in force. It is strictly regulated to protect your rights and your privacy.',
       declarationsObjetRetraitement:
-        'DGCCRF, as operator of the online service, undertakes not to make use of any personal information shared by the user for commercial purposes. Statements may be reprocessed by the authority for statistical purposes as part of its remit. Information contained on SignalConso does not include personal or nominative data and is provided free of charge without restriction on the online service ',
+        'The DGCCRF, as operator of the website, undertakes not to sell any personal information provided by the user. Statements may be processed for statistical purposes by the administration as part of its missions. The information published on the public website contains no personally identifiable data and is made available freely and free of charge on the website ',
       aFrequenceReguliere: 'on a regular basis.',
       utilisateurDroitAcces:
-        'Users have a right of access, rectification, erasure and objection over their personal data, which can be exercised upon request ',
+        'Users have the right to access, rectify, delete and object to the processing of their personal data upon simple request ',
       parEmail: 'by email.',
       consultezInterfaceCnil1: 'Visit ',
       consultezInterfaceCnil2:
-        "'s website for more information about your data rights. If, after contacting us, you believe that your data protection rights have not been respected, you can submit a complaint to the French Data Protection Authority (CNIL).",
+        ' for more information about your rights. If, after contacting us, you believe that your data protection rights (“Informatique et Libertés”) have not been respected, you can submit a complaint to the CNIL.',
+      siteCnilLink: 'the CNIL website',
       droitAccesDonnees: 'Right of access to data',
       conformementRGPD:
-        'In accordance with Regulation (EU) 2016/679 of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (GDPR) and the French Data Protection Act 78-17 of 6 January 1978, as amended, on data protection, computer records and privacy, persons concerned by this personal data processing action may access, rectify, or request the erasure of, their personal data.',
+        'In accordance with Regulation (EU) 2016/679 of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (GDPR) and the amended French Law No. 78-17 of 6 January 1978 on information technology, data files and civil liberties, the persons concerned by this personal data processing may access their data, rectify it and request its erasure.',
       utilisateurDroitAccesEmail:
-        'Users have a right of access, rectification, erasure and objection over their personal data, which can be exercised upon request by email. Write to us at ',
+        'Users have the right to access, rectify, delete and object to the processing of their personal data upon simple request by email. Write to us at ',
       exercerDroitsQuestionTraitement:
-        'To exercise your rights, or if you have any queries about how your personal data is processed, you can contact the DGCCRF data protection officer:',
+        'To exercise your rights or for any question about the processing of your data, you can contact the DGCCRF data protection officer:',
       voiePostale: 'By post:',
       referentProtectionDonnees1: 'The data protection officer',
       referentProtectionDonnees2: 'DGCCRF, 59 boulevard Vincent Auriol, 75703 Paris Cedex 13.',
       voieElectronique: 'By email:',
-      droitLimitationTraitement1: 'You also have a right to limit the processing of your data. Consult the online interface ',
+      droitLimitationTraitement1: 'You also have the right to restrict the processing of your data. Visit ',
       droitLimitationTraitement2: ' for more information on your rights.',
-      plusInfosGestionCookies: 'For more information on how to manage cookies on SignalConso, go to',
+      plusInfosGestionCookies: 'For more information on cookie management on Conso.gouv.<em>fr</em>, see the section',
       gestionCookies: 'Cookie management',
-      cookiesDeposesOptOut: 'Cookies deposited and opt-out',
+      cookiesDeposesOptOut: 'Cookies and opt-out',
       interfaceEnLigneDeposeCookie:
-        'When you visit SignalConso, a small text file (cookie) is installed on your computer. This allows us to measure the number of visits and to establish the most frequently visited pages.',
+        'This website places cookies (small text files) on your device when you visit it. This allows us to measure the number of visits and to understand which pages are the most visited.',
       droitIntroduireReclamation:
-        'You may also lodge a complaint with the relevant supervisory authority. In this case, this is the French Data Protection Authority (CNIL):',
-      commissionNationaleInformatiqueLibertes1: "Commission Nationale de l'Informatique et des Libertés",
+        'Finally, you also have the right to lodge a complaint with the supervisory authority. This right is exercised with the CNIL:',
+      commissionNationaleInformatiqueLibertes1: 'Commission nationale de l’informatique et des libertés',
       commissionNationaleInformatiqueLibertes2: '3 Place de Fontenoy',
-      commissionNationaleInformatiqueLibertes3: '75007 PARIS.',
-      enqueteSatisfaction: 'Consent Clause for Personal Data Processing – Satisfaction Survey',
+      commissionNationaleInformatiqueLibertes3: '75007 PARIS',
+      enqueteSatisfaction: 'Consent clause for the processing of personal data – Satisfaction survey',
       enqueteSatisfaction1:
-        'As part of the continuous improvement of its services, SignalConso may send you satisfaction surveys. You must expressly consent to the processing of your data for this purpose. This processing is based on your consent, which you can withdraw at any time via the form available on',
+        'As part of the continuous improvement of its services, Conso.gouv.<em>fr</em> may send you satisfaction surveys. You must expressly consent to your data being processed for this purpose. This processing is based on your consent, which you can withdraw at any time using the form available on',
       enqueteSatisfaction3:
-        'This will result in the cessation of future satisfaction surveys. Withdrawing your consent does not affect any actions taken before this withdrawal.',
+        'This will stop any future satisfaction surveys from being sent. Withdrawing your consent does not affect any actions taken before the withdrawal.',
       enqueteSatisfaction2bis: 'this page',
     },
     planDuSite: {
@@ -619,86 +607,88 @@ export const en = {
     },
 
     conditionsgeneralesconso: {
-      description:
-        "Users must agree to SignalConso's online terms of use, which cover all software and applications, including websites, sections of websites and mobile apps.",
-      signalConsoTitle: 'What can the SignalConso online service be used for?',
+      description: 'Users of the signal.conso.gouv.fr website must accept the terms of use.',
+      signalConsoTitle: 'What is the signal.conso.gouv.fr website for?',
       signalConsoDescriptionPart1:
-        "SignalConso's online service allows consumers to learn more about consumer law and their rights, as well as report an issue with a company.",
+        'The signal.conso.gouv.fr website allows consumers to submit a report to a company. You access signal.conso.gouv.fr from Conso.gouv.<em>fr</em>.',
       signalConsoDescriptionPart2:
-        "To learn about your rights, visit Conso.gouv.<em>fr</em>, <a href='https://www.servicepublic.gouv.fr/particuliers/vosdroits/N19803'>https://www.servicepublic.gouv.fr/particuliers/vosdroits/N19803</a> and <a href='https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire'>https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire</a>.",
-      signalConsoDescriptionPart3: 'It is not the type of service to be called on in an emergency requiring first responders. ',
-      appelUrgence: 'For that, you should call 112.',
-      servicePayantTitle: 'Is SignalConso a paid service?',
-      servicePayantDescription: 'Our online service is available free of charge for all users with internet access.',
-      signalerTitle: 'What can someone report using SignalConso ?',
+        "To learn about your rights, visit Conso.gouv.<em>fr</em>, <a href='https://www.service-public.gouv.fr/particuliers/vosdroits/N19803' target='_blank'>https://www.service-public.gouv.fr/particuliers/vosdroits/N19803</a> and <a href='https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire' target='_blank'>https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire</a>.",
+      signalConsoDescriptionPart3:
+        'The website must under no circumstances be used for an emergency requiring the intervention of the emergency services. ',
+      appelUrgence: 'In that case, call 112.',
+      servicePayantTitle: 'Is this service free of charge?',
+      servicePayantDescription: 'The website is available free of charge to all users with internet access.',
+      signalerTitle: 'What can be reported?',
       signalerDescription:
-        'Users can report breaches of the Consumer Code, as well as contractual disputes they experience with businesses. The service cannot be used to raise disputes with individuals.',
-      traiteSignalementsTitle: 'Who handles reports to SignalConso ?',
+        'You can submit a report to a company: a breach of the Consumer Code or a contractual dispute. It is not possible to submit a report about a private individual.',
+      traiteSignalementsTitle: 'Who handles reports?',
       traiteSignalementsDescription:
-        'Reports are handled by our staff at SignalConso, who check to confirm that the report falls within the scope of our online service and that the information received is not "sensitive".',
-      signalementsVisibles: 'Reports are made visible to the following parties:',
-      signalementsVisibleEntreprise: 'the company, whose business is subject of the report, ',
-      signalementsVisibleDGCCRF: 'DGCCRF staff, who are qualified to conduct investigations',
-      anonymatTitle: 'Are reports anonymous ?',
-      anonymatDescriptionPart1: 'Users must sign in with SignalConso and DGCCRF, giving their full name and email address.',
+        'The company handles your report. In all cases, your report is recorded in the database of the DGCCRF (Directorate General for Competition Policy, Consumer Affairs and Fraud Control).',
+      signalementsVisibles: 'Reports are then visible:',
+      signalementsVisibleEntreprise: 'to the professional whose company is the subject of the report,',
+      signalementsVisibleDGCCRF: 'to DGCCRF officers, who are authorised to carry out investigations.',
+      anonymatTitle: 'Are reports anonymous?',
+      anonymatDescriptionPart1:
+        'Users must identify themselves to the DGCCRF and to the company by giving their last name, first name and email address.',
       anonymatDescriptionPart2:
-        'However, users may choose to keep their identity secret from the companies or businesses they report.',
-      suiviDossierTitle: 'Is it possible to track the status of a report ?',
+        'To ask the DGCCRF a question or report an issue to it without revealing your identity to the company, use the DGCCRF online procedures on Conso.gouv.<em>fr</em>.',
+      suiviDossierTitle: 'Is there any follow-up of reports?',
       suiviDossierDescription:
-        'It is not possible to track the status of individual reports on SignalConso. Reports are handled collectively.',
-      risqueDenonciationTitle: 'What are the potential consequences of making a false statement ?',
+        'The signal.conso.gouv.fr website does not offer personalised follow-up of reports by the DGCCRF, but confirmation emails will be sent to you if the company responds.',
+      risqueDenonciationTitle: 'What are the risks of making a false accusation?',
       risqueDenonciationDescription1:
-        'Under Article 226-10 of the Criminal Code, "false statements, made by any means and directed at a specific individual, concerning an action that could result in judicial, administrative or disciplinary penalties and that are known to be partly or wholly inaccurate, to an officer of the court or an officer of law-enforcement or administrative police, to an authority with the power to pursue further action or to refer the matter to a relevant authority, or to senior managers or the employer of the individual subject of the statement, are punishable by five years\' imprisonment and a fine of €45,000".',
+        'Article 226-10 of the French Criminal Code provides that "a false accusation, made by any means and directed against a specific person, of a fact likely to result in judicial, administrative or disciplinary sanctions, and which is known to be wholly or partly inaccurate, when it is addressed either to a judicial officer or to an administrative or judicial police officer, or to an authority with the power to act on it or to refer it to the competent authority, or to the hierarchical superiors or employer of the person accused, is punishable by five years\' imprisonment and a fine of €45,000."',
       risqueDenonciationDescription2:
-        'Misuse of the online service for the purpose of making false statements shall result in prosecution.',
-      traitementSignalementsAbusifsTitle: 'Wrongful or fraudulent reports',
+        'Misuse of the signal.conso.gouv.fr website to make false accusations will result in legal proceedings.',
+      traitementSignalementsAbusifsTitle: 'Handling of abusive or fraudulent reports',
       traitementSignalementsAbusifsDescription1:
-        'The right to recourse online does not apply to communications made through misuse, by virtue of their volume, their repetitive or systematic nature, or communications that could undermine the security of computer systems or cause harm to an individual or legal entity (e.g. death threats, insults).',
+        'The right to submit requests electronically does not apply to abusive submissions. A submission is abusive because of its number, or its repetitive or systematic nature (Article L. 112-11 of the Code of Relations between the Public and the Administration). It is also abusive if it threatens the security of information systems, or if it harms natural or legal persons (death threats, insults, etc.).',
       traitementSignalementsAbusifsDescription2:
-        'Users who make repeated reports with the potential to cause disruption to the service, or that might overload the systems and resources used to deliver the service, could have their user accounts blocked.',
-      mentionsLegalesTitle: 'Legal Notices',
+        'Repeated reports that disrupt the service or place a disproportionate burden on it may result in the addresses concerned being blocked.',
+      mentionsLegalesTitle: 'Legal notice',
       mentionsLegalesDescriptionPart1:
-        'The SignalConso website, https://signal.conso.gouv.fr, is published by the Directorate General for Competition Policy, Consumer Affairs and Fraud Control (DGCCRF), 59 boulevard Vincent Auriol, 75013 Paris.',
-      mentionsLegalesDescriptionPart2:
-        "The SignalConso website, https://signal.conso.gouv.fr, is hosted by Clever Cloud, with registered office at 3 rue de l'Allier, 44000 Nantes.",
+        'The signal.conso.gouv.fr website is published by the Directorate General for Competition Policy, Consumer Affairs and Fraud Control (DGCCRF), 59 boulevard Vincent Auriol, 75703 Paris Cedex 13.',
+      mentionsLegalesDescriptionPart2: 'Publication director: Isabelle Collin, Programme director',
+      mentionsLegalesDescriptionPart3:
+        'Design and development: Klee Group, Rue de la Boursidière Bât. N, 92350 Le Plessis-Robinson',
+      mentionsLegalesDescriptionPart4:
+        'The signal.conso.gouv.fr website is hosted by Clever Cloud, 4 rue Voltaire, 44000 Nantes. Phone: 02 85 52 07 69',
       proprieteIntellectuelleTitle: 'Intellectual property',
       proprieteIntellectuelleDescription:
-        'All trademarks, logos, emblems and other content on the online service are protected under the French Intellectual Property Code, and in particular by copyright.',
+        'The trademarks, logos, signs and all other content of the website are protected by the French Intellectual Property Code, and in particular by copyright.',
     },
 
     conditionsGeneralesUtilisationPro: {
-      intro:
-        'The general terms and conditions must be accepted by the professional in order to use the SignalConso online interface.',
-      gratuiteTitle: 'Free of charge SignalConso platform',
-      gratuiteContent: 'The online interface is accessible free of charge to professionals.',
+      intro: 'Professionals must accept the terms of use in order to use the signal.conso.gouv.fr website.',
+      gratuiteTitle: 'The signal.conso.gouv.fr platform is free of charge',
+      gratuiteContent: 'The website is available free of charge to professionals.',
       reclamationsContent1:
-        'If you receive a solicitation asking for money in the context of SignalConso, refuse the proposal and quickly alert the DIRECCTE or DDPP in your area.',
-      reclamationsContent2: 'Contact details available here:',
+        'If you receive a request for payment in connection with signal.conso.gouv.fr, refuse it and promptly alert the DDPP or DREETS in your département.',
+      reclamationsContent2: 'Contact details are available here:',
       coordonneesTitle: 'DDPP and DDCSPP contact details (new window)',
       coordonneesLink: 'https://www.economie.gouv.fr/dgccrf/coordonnees-des-DDPP-et-DDCSPP',
-      objectionsTitle: 'Objections regarding the complaint filed',
+      objectionsTitle: 'Objections to a submitted report',
       objectionsContent1:
-        'If you contest the complaint that has been filed, you can notify it directly in your professional space.',
+        'If you dispute the report that has been submitted, you can say so directly in your professional space.',
       objectionsContent2:
-        'Your response will be transmitted to the consumer and to the DGCCRF. A second response space allows you to provide information to the DGCCRF only. You can attach attachments to it.',
-      objectionsReminder: 'As a reminder, it is the findings made by investigators during an inspection that are binding.',
+        'Your response will be sent to the consumer and to the DGCCRF. A second response field allows you to provide information to the DGCCRF only. You can attach documents to it.',
+      objectionsReminder: 'Please note that the findings made by investigators during an inspection are authoritative.',
       contactTitle: 'Contacting the consumer',
       contactContent:
-        'If the consumer has wished to transfer his or her contact details to you, you can contact him or her. This contact must be courteous and made only within the framework of the complaint. Its purpose is notably to recover missing information and if necessary to deal with the dispute.',
-      contactProhibitions1: "It is forbidden to use the consumer's contact details for commercial prospecting purposes.",
-      contactProhibitions2:
-        'It is forbidden to intimidate or harass the consumer in order to have him or her withdraw his or her complaint.',
+        'If the consumer has chosen to share their contact details with you, you may contact them. This contact must be courteous and made solely in connection with the report. Its purpose is, in particular, to obtain missing information and, if necessary, to resolve the dispute.',
+      contactProhibitions1: 'It is forbidden to use the consumer’s contact details for commercial prospecting purposes.',
+      contactProhibitions2: 'It is forbidden to intimidate or harass the consumer in order to make them withdraw their report.',
       contactAbuse: 'Any abuse may result in legal proceedings.',
-      denonciationTitle: 'False denunciation',
+      denonciationTitle: 'False accusations',
       denonciationContent:
-        'Article 226-10 of the Penal Code provides that "the denunciation, made by any means and directed against a specific person, of a fact which is likely to result in judicial, administrative or disciplinary sanctions and which is known to be totally or partially inaccurate, when it is addressed either to an officer of the judicial or administrative police or to an authority having the power to follow it up or to refer it to the competent authority, or to the hierarchical superiors or employer of the person denounced, shall be punished by five years\' imprisonment and a fine of €45,000."',
+        'Article 226-10 of the French Criminal Code provides that "a false accusation, made by any means and directed against a specific person, of a fact likely to result in judicial, administrative or disciplinary sanctions, and which is known to be wholly or partly inaccurate, when it is addressed either to a judicial officer or to an administrative or judicial police officer, or to an authority with the power to act on it or to refer it to the competent authority, or to the hierarchical superiors or employer of the person accused, is punishable by five years’ imprisonment and a fine of €45,000."',
       denonciationPunishment:
-        'The misuse of the online reporting interface for false denunciations will result in legal proceedings.',
-      mentionsLegalesTitle: 'Legal notices',
-      mentionsLegalesContent: 'The legal notices (publisher, design and development, host) can be found in the Consumer tab.',
+        'Misuse of the signal.conso.gouv.fr website to make false accusations will result in legal proceedings.',
+      mentionsLegalesTitle: 'Legal notice',
+      mentionsLegalesContent: 'The legal notice (publisher, design and development, host) can be found in the Consumer tab.',
       proprieteIntellectuelleTitle: 'Intellectual property',
       proprieteIntellectuelleContent:
-        'The trademarks, logos, signs and any other content of the online interface are protected by the Intellectual Property Code and more particularly by copyright.',
+        'The trademarks, logos, signs and all other content of the website are protected by the French Intellectual Property Code, and in particular by copyright.',
     },
     footer: {
       text1:

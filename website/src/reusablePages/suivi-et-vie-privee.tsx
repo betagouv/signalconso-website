@@ -24,8 +24,6 @@ export const SuiviEtViePrivee = ({params}: any) => {
       <h1>{m.suiviEtViePrivee.suiviAudienceViePrivee}</h1>
       <h2 className="fr-h4">{m.suiviEtViePrivee.donneesPersonnellesTitre}</h2>
       <p>
-        {m.suiviEtViePrivee.donneesPersonnelles0}
-        <br />
         <span dangerouslySetInnerHTML={{__html: m.suiviEtViePrivee.donneesPersonnelles1}} />
         <br />
         <span dangerouslySetInnerHTML={{__html: m.suiviEtViePrivee.donneesPersonnelles2}} />
@@ -59,8 +57,8 @@ export const SuiviEtViePrivee = ({params}: any) => {
       </p>
       <p>
         {m.suiviEtViePrivee.consultezInterfaceCnil1}
-        <a target="_blank" rel="noreferrer" href="https://cnil.fr">
-          cnil.fr
+        <a target="_blank" rel="noreferrer" href={`https://www.cnil.fr/${params.lang}`}>
+          {m.suiviEtViePrivee.siteCnilLink}
         </a>
         {m.suiviEtViePrivee.consultezInterfaceCnil2}
       </p>
@@ -71,6 +69,7 @@ export const SuiviEtViePrivee = ({params}: any) => {
         <a href={`/${params.lang}${internalPageDefs.consentementEnqueteSatisfaction.url}`} rel="noreferrer">
           {m.suiviEtViePrivee.enqueteSatisfaction2bis}
         </a>
+        .
         <br />
         <br />
         {m.suiviEtViePrivee.enqueteSatisfaction3}
@@ -102,7 +101,7 @@ export const SuiviEtViePrivee = ({params}: any) => {
       <p>
         {m.suiviEtViePrivee.droitLimitationTraitement1}
         <a target="_blank" rel="noreferrer" href={`https://www.cnil.fr/${params.lang}`}>
-          CNIL
+          {m.suiviEtViePrivee.siteCnilLink}
         </a>
         {m.suiviEtViePrivee.droitLimitationTraitement2}
       </p>
@@ -127,7 +126,7 @@ export const SuiviEtViePrivee = ({params}: any) => {
       />
       <p>
         <span dangerouslySetInnerHTML={{__html: m.suiviEtViePrivee.plusInfosGestionCookies}} />{' '}
-        <Link href={pagesDefs.cookies.urlRelative}>{m.suiviEtViePrivee.gestionCookies}</Link>
+        <Link href={pagesDefs.cookies.urlRelative}>{m.suiviEtViePrivee.gestionCookies}</Link>.
       </p>
     </ContentPageContainer>
   )

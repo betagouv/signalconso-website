@@ -69,9 +69,12 @@ function ConditionsGeneralesUtilisationConso(params: any) {
       <h2 className="fr-h4">{m.conditionsgeneralesconso.signalerTitle}</h2>
       <p>{m.conditionsgeneralesconso.signalerDescription}</p>
       <h2 className="fr-h4">{m.conditionsgeneralesconso.traiteSignalementsTitle}</h2>
-      <p>{m.conditionsgeneralesconso.traiteSignalementsDescription}</p>
-      {m.conditionsgeneralesconso.signalementsVisibles}
-      <ul>
+      <p className="mb-0">
+        {m.conditionsgeneralesconso.traiteSignalementsDescription}
+        <br />
+        {m.conditionsgeneralesconso.signalementsVisibles}
+      </p>
+      <ul className="mb-6">
         <li>{m.conditionsgeneralesconso.signalementsVisibleEntreprise}</li>
         <li>{m.conditionsgeneralesconso.signalementsVisibleDGCCRF}</li>
       </ul>
@@ -98,8 +101,12 @@ function ConditionsGeneralesUtilisationConso(params: any) {
       <h2 className="fr-h4">{m.conditionsgeneralesconso.mentionsLegalesTitle}</h2>
       <p>
         {m.conditionsgeneralesconso.mentionsLegalesDescriptionPart1}
-        <br /> {/*FIXME Coordonnées à ajouter.*/}
+        <br />
         {m.conditionsgeneralesconso.mentionsLegalesDescriptionPart2}
+        <br />
+        {m.conditionsgeneralesconso.mentionsLegalesDescriptionPart3}
+        <br />
+        {m.conditionsgeneralesconso.mentionsLegalesDescriptionPart4}
       </p>
       <h2 className="fr-h4">{m.conditionsgeneralesconso.proprieteIntellectuelleTitle}</h2>
       <p>{m.conditionsgeneralesconso.proprieteIntellectuelleDescription}</p>
@@ -144,7 +151,6 @@ function ConditionsGeneralesUtilisationPro(params: any) {
         {m.conditionsGeneralesUtilisationPro.contactContent}
         <br />
         <b>
-          {' '}
           {m.conditionsGeneralesUtilisationPro.contactProhibitions1}
           <br />
           {m.conditionsGeneralesUtilisationPro.contactProhibitions2}
