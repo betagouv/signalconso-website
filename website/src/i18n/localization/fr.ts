@@ -171,17 +171,16 @@ export const fr = {
       banniereContenu: 'Ce site n’affiche pas de bannière : les cookies utilisés sont exemptés de consentement.',
       respectLoiContenu:
         'La loi exempte d’autorisation préalable certains outils de mesure d’audience, s’ils sont configurés pour respecter la vie privée. Nous respectons cette règle.',
-      cookiesTechniquesTitre: "Les cookies de mesure d'audience exemptés de consentement nous permettent:",
-      cookiesTechniquesContenu:
-        "D’obtenir des statistiques anonymes sur la fréquentation du site, afin d'analyser son contenu et de détecter d'éventuels problèmes de navigation;",
+      cookiesTechniques:
+        'Les cookies de mesure d’audience exemptés de consentement nous permettent d’obtenir des statistiques anonymes sur la fréquentation du site, afin d’analyser son contenu et de détecter d’éventuels problèmes de navigation.',
       definitionTitre: 'Cookies',
       definition:
         'Définition : Le cookie est un petit fichier texte enregistré par le navigateur de votre ordinateur, tablette ou téléphone. Quand vous consultez le site signal.conso.gouv.fr, il conserve les données décrites ci-dessous pour faciliter la navigation et permettre certaines fonctionnalités.',
-      natureTitre: 'Nature des cookies déposés sur le site signal.conso.gouv.fr:',
+      natureTitre: 'Nature des cookies déposés sur le site signal.conso.gouv.fr :',
       natureContenu:
         'Nous n’utilisons que des cookies exemptés de consentement : des cookies de mesure d’audience et un cookie technique pour la langue. Le cookie de langue est indispensable à votre navigation. Les cookies de mesure d’audience peuvent être refusés sans gêner la navigation.',
       listeTitre: 'Liste des cookies déposés',
-      listeDescription: "Les cookies de mesure d'audience (Eulerian / Matomo):",
+      listeDescription: 'Les cookies de mesure d’audience (Eulerian, Matomo) :',
       nomCookie: 'Nom du cookie',
       finalite: 'Finalité',
       dureeConservation: 'Durée de conservation',
@@ -199,34 +198,28 @@ export const fr = {
         'Les données collectées permettent de fournir uniquement des données statistiques anonymes de fréquentation (le nombre de pages vues, le nombre de visites, leur fréquence de retour, …).',
       donneesCollecteesContenu2: 'Les données collectées sont conservées 25 mois au plus.',
       outilEulerian:
-        'Nous utilisons l‘outil de mesure d’audience Eulerian. Cet outil est configuré selon les lignes directrices de la CNIL sur les cookies de mesure d’audience exemptés de consentement ',
+        'Nous utilisons l’outil de mesure d’audience Eulerian. Cet outil est configuré selon les lignes directrices de la CNIL sur les cookies de mesure d’audience exemptés de consentement ',
       outilEulerianLink: 'en savoir plus',
       anonymisation:
-        'Aucune des données personnelles ne sont exploitées par le site signal.conso.fr. Votre adresse IP, par exemple, est anonymisée avant d’être enregistrée. Il est donc impossible d’associer vos visites sur ce site à votre personne.',
+        'Aucune donnée personnelle n’est exploitée par le site signal.conso.gouv.fr. Votre adresse IP, par exemple, est anonymisée avant d’être enregistrée. Il est donc impossible d’associer vos visites sur ce site à votre personne.',
       cookiesEulerian:
         'Le cookie utilisé par Eulerian s’appelle etuix. Sa durée de conservation est de 13 mois. Il n’est pas cédé à des tiers ni utilisé à d’autres fins.',
       outilMatomo:
         'Il en est de même pour l’outil de mesure d’audience Matomo, qui permet de conserver l’historique des statistiques anonymes de fréquentation recueillies depuis le lancement du site.',
       cookiesMatomo:
-        "Les cookies utilisés par Matomo s'appellent _pk_session, _pk_id et _pk_ref. Leur durée va de de 30 minutes à 13 mois. Ils ne sont pas cédés à des tiers ni utilisés à d'autres fins.",
+        'Les cookies utilisés par Matomo s’appellent _pk_session, _pk_id et _pk_ref. Leur durée va de 30 minutes à 13 mois. Ils ne sont pas cédés à des tiers ni utilisés à d’autres fins.',
       renseignementsSuiviAudience:
-        'Pour plus de renseignements sur la gestion de la vie privée sur Conso.gov.<em>fr</em>, vous pouvez également consulter la rubrique ',
-      renseignementsSuiviAudienceLink: "suivi d'audience et vie privée",
-      accepterRefuserTitre: 'Comment accepter ou refuser les cookies:',
+        'Pour plus de renseignements sur la gestion de la vie privée sur Conso.gouv.<em>fr</em>, vous pouvez également consulter la rubrique ',
+      renseignementsSuiviAudienceLink: 'suivi d’audience et vie privée',
+      accepterRefuserTitre: 'Comment accepter ou refuser les cookies :',
       parametrerNavigateurContenu1:
-        'Vous pouvez paramétrer votre navigateur pour supprimer les cookies déjà installés sur votre appareil, pour être invité à les accepter ou les refuser au cas par cas, ou pour les accepter ou les refuser automatiquement, sur certains sites ou sur tous les sites. Toutefois, refuser les cookies peut empêcher certaines fonctionnalités du site de fonctionner.  ',
+        'Vous pouvez paramétrer votre navigateur pour supprimer les cookies déjà installés sur votre appareil, pour être invité à les accepter ou les refuser au cas par cas, ou pour les accepter ou les refuser automatiquement, sur certains sites ou sur tous les sites. Toutefois, refuser les cookies peut empêcher certaines fonctionnalités du site de fonctionner.',
       parametrerNavigateurContenu2:
-        'Les paramétrages de gestion des cookies varient selon les navigateurs. Les instructions à ce sujet pour les navigateurs les plus courants sont disponibles en cliquant sur les liens ci-dessous:',
+        'Les paramétrages de gestion des cookies varient selon les navigateurs. Les instructions à ce sujet pour les navigateurs les plus courants sont disponibles en cliquant sur les liens ci-dessous :',
       edge: 'Microsoft Edge',
       chrome: 'Google Chrome',
-      chromeInstructions:
-        "Ouvrez Google Chrome. Dans la barre d'outils du navigateur, cliquez sur Plus. Placez votre curseur sur Plus d'outils, puis cliquez sur Effacer les données de navigation. Dans la fenêtre \"Effacer les données de navigation\", cochez les cases Cookies et données d'autres sites ou plug-in et Images et fichiers en cache. Utilisez le menu en haut pour sélectionner la quantité de données que vous souhaitez supprimer. Sélectionnez Depuis le début pour tout supprimer. Cliquez sur Effacer les données de navigation.",
       firefox: 'Mozilla Firefox',
-      firefoxInstructions:
-        'Allez dans l\'onglet "Outils" du navigateur puis sélectionnez le menu "Options" Dans la fenêtre qui s\'affiche, choisissez "Vie privée" et cliquez sur "supprimer des cookies spécifiques" Repérez les fichiers qui contiennent le nom "à compléter". Sélectionnez-les et supprimez-les.',
       safari: 'Safari',
-      safariInstructions:
-        'Dans votre navigateur, choisissez le menu Édition > Préférences. Cliquez sur Sécurité. Cliquez sur Afficher les cookies. Sélectionnez les cookies qui contiennent le nom "à compléter" et cliquez sur Effacer ou sur Tout effacer. Après avoir supprimé les cookies, cliquez sur Terminé.',
       plusRenseignementsCNIL:
         'Pour plus de renseignements sur les cookies et la façon de paramétrer votre navigateur, vous pouvez également consulter ',
       plusRenseignementsCNILLink: 'le site de la CNIL',
@@ -491,63 +484,61 @@ export const fr = {
       tab2: 'Professionnel',
     },
     suiviEtViePrivee: {
-      suiviAudienceViePrivee: "Suivi d'audience et vie privée",
+      suiviAudienceViePrivee: 'Suivi d’audience et vie privée',
       donneesPersonnellesTitre: 'Données personnelles',
-      donneesPersonnelles0:
-        'Une intelligence artificielle résume et classe les réclamations selon leur importance, pour aider les agents à en prendre. Elle ne prend aucune décision : un agent décide toujours.',
       donneesPersonnelles1:
-        'Les informations recueillies dans le formulaire de réclamation du site signal.conso.gouv.fr sont enregistrées dans un fichier informatisé par l’équipe de Conso.gouv.<em>fr</em> (DGCCRF). Elles permettent aux professionnels de se corriger et à la DGCCRF de suivre les réclamations à des fins de contrôle.  ',
+        'Les informations recueillies dans le formulaire de réclamation du site signal.conso.gouv.fr sont enregistrées dans un fichier informatisé par l’équipe de Conso.gouv.<em>fr</em> (DGCCRF). Elles permettent aux professionnels de se corriger et à la DGCCRF de suivre les réclamations à des fins de contrôle.',
       donneesPersonnelles2:
-        'Les questions posées à la DGCCRF sur Conso.gouv.<em>fr</em> sont analysées pour fournir une réponse adaptée et simple, conforme à la mission de service public de la DGCCRF : la protection des consommateurs.  ',
+        'Les questions posées à la DGCCRF sur Conso.gouv.<em>fr</em> sont analysées pour fournir une réponse adaptée et simple, conforme à la mission de service public de la DGCCRF : la protection des consommateurs.',
       donneesPersonnelles3:
         'La base légale de ces traitements est la mission de service public de la DGCCRF, habilitée à contrôler et sanctionner les manquements relatifs au code de la consommation et au code de commerce (articles L. 511-3 du code de la consommation et L. 450-1 du code de commerce).',
       donneesPersonnelles4:
-        'Les informations demandées lors du dépôt de la réclamation sont nécessaires pour traiter les réclamations',
+        'Les informations demandées lors du dépôt de la réclamation sont nécessaires pour traiter les réclamations.',
       donneesPersonnelles5:
-        "En particulier, l'adresse courriel pourra être utilisée par le site pour informer le consommateur du suivi de sa réclamation (système de notification).",
+        'En particulier, l’adresse courriel pourra être utilisée par le site pour informer le consommateur du suivi de sa réclamation (système de notification).',
       donneesPersonnelles6:
         'Les informations relatives à la réclamation (c’est-à-dire la déclaration et les pièces jointes) sont conservées 5 ans par la DGCCRF pour les besoins des enquêtes et les suites éventuelles.',
       donneesPersonnelles7:
-        "Dans le cadre de notre engagement de transparence et de respect de la vie privée des consommateurs, nous tenons à vous informer que, les données collectées lors d'une réclamation sur un produit dangereux sont transmises à l’ANSES (Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail) dans le cadre de sa mission de service public. Cette transmission respecte les lois et réglementations en vigueur. Elle est strictement encadrée pour protéger vos droits et votre vie privée.",
+        'Dans le cadre de notre engagement de transparence et de respect de la vie privée des consommateurs, nous vous informons que les données collectées lors d’une réclamation sur un produit dangereux sont transmises à la DGAL (Direction générale de l’alimentation), dans le cadre de sa mission de service public. Cette transmission respecte les lois et règlements en vigueur. Elle est strictement encadrée pour protéger vos droits et votre vie privée.',
       declarationsObjetRetraitement:
-        "La DGCCRF, en sa qualité d’exploitant du site, s'engage à n'opérer aucune commercialisation des informations personnelles transmises par l'usager. Les déclarations peuvent faire l’objet d'un retraitement statistique par l’administration dans le cadre de ses missions. Les informations présentes sur le site public ne comportent pas de données nominatives et sont mises à disposition de manière libre et gratuite sur le site ",
+        'La DGCCRF, en sa qualité d’exploitant du site, s’engage à n’opérer aucune commercialisation des informations personnelles transmises par l’usager. Les déclarations peuvent faire l’objet d’un retraitement statistique par l’administration dans le cadre de ses missions. Les informations présentes sur le site public ne comportent pas de données nominatives et sont mises à disposition de manière libre et gratuite sur le site ',
       aFrequenceReguliere: 'à fréquence régulière.',
       utilisateurDroitAcces:
-        "L’utilisateur dispose d'un droit d'accès, de rectification, de suppression et d'opposition de ses données personnelles sur simple demande ",
+        'L’utilisateur dispose d’un droit d’accès, de rectification, de suppression et d’opposition de ses données personnelles sur simple demande ',
       parEmail: 'par email.',
-      consultezInterfaceCnil1: 'Consultez le site de la ',
+      consultezInterfaceCnil1: 'Consultez ',
       consultezInterfaceCnil2:
         ' pour plus d’informations sur vos droits. Si vous estimez, après nous avoir contactés, que vos droits « Informatique et Libertés » ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL.',
-      droitAccesDonnees: "Droit d'accès aux données",
+      siteCnilLink: 'le site de la CNIL',
+      droitAccesDonnees: 'Droit d’accès aux données',
       conformementRGPD:
-        "Conformément au Règlement 2016/679 du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données (RGPD) et à la loi n°78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés modifiée, les personnes concernées par ce traitement de données personnelles peuvent accéder aux données les concernant, les rectifier, demander leur effacement.",
+        'Conformément au Règlement 2016/679 du 27 avril 2016 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel et à la libre circulation de ces données (RGPD) et à la loi n°78-17 du 6 janvier 1978 relative à l’informatique, aux fichiers et aux libertés modifiée, les personnes concernées par ce traitement de données personnelles peuvent accéder aux données les concernant, les rectifier, demander leur effacement.',
       utilisateurDroitAccesEmail:
-        "L’utilisateur dispose d'un droit d'accès, de rectification, de suppression et d'opposition de ses données personnelles sur simple demande par email. Ecrivez-nous à ",
+        'L’utilisateur dispose d’un droit d’accès, de rectification, de suppression et d’opposition de ses données personnelles sur simple demande par email. Écrivez-nous à ',
       exercerDroitsQuestionTraitement:
-        'Pour exercer vos droits ou pour toute question sur le traitement de vos données vous pouvez contacter le référent de la protection des données de la DGCCRF:',
-      voiePostale: 'Par voie postale:',
+        'Pour exercer vos droits ou pour toute question sur le traitement de vos données vous pouvez contacter le référent de la protection des données de la DGCCRF :',
+      voiePostale: 'Par voie postale :',
       referentProtectionDonnees1: 'Le référent protection des données',
       referentProtectionDonnees2: 'DGCCRF, 59 boulevard Vincent Auriol, 75703 Paris Cedex 13.',
       voieElectronique: 'Par voie électronique :',
-      droitLimitationTraitement1:
-        'Vous disposez également d’un droit à la limitation du traitement de vos données. Consultez le site  ',
+      droitLimitationTraitement1: 'Vous disposez également d’un droit à la limitation du traitement de vos données. Consultez ',
       droitLimitationTraitement2: ' pour plus d’informations sur vos droits.',
       plusInfosGestionCookies:
-        "Pour plus d'information sur la gestion des cookies dans Conso.gouv.<em>fr</em>, consultez la rubrique",
+        'Pour plus d’information sur la gestion des cookies dans Conso.gouv.<em>fr</em>, consultez la rubrique',
       gestionCookies: 'Gestion des cookies',
       cookiesDeposesOptOut: 'Cookies déposés et opt-out',
       interfaceEnLigneDeposeCookie:
         'Ce site dépose des cookies (petits fichiers texte) sur votre appareil lorsque vous le consultez. Cela nous permet de mesurer le nombre de visites et de comprendre quelles sont les pages les plus consultées.',
       droitIntroduireReclamation:
-        "Enfin, vous disposez également du droit d'introduire une réclamation auprès de l'autorité de contrôle. L'exercice de ce droit s'effectue auprès de la CNIL:",
-      commissionNationaleInformatiqueLibertes1: "Commission nationale de l'Informatique et des libertés",
+        'Enfin, vous disposez également du droit d’introduire une réclamation auprès de l’autorité de contrôle. L’exercice de ce droit s’effectue auprès de la CNIL :',
+      commissionNationaleInformatiqueLibertes1: 'Commission nationale de l’informatique et des libertés',
       commissionNationaleInformatiqueLibertes2: '3 Place de Fontenoy',
       commissionNationaleInformatiqueLibertes3: '75007 PARIS',
       enqueteSatisfaction: 'Clause de consentement au traitement des données personnelles – Enquête de satisfaction',
       enqueteSatisfaction1:
         'Dans le cadre de l’amélioration continue de ses services, Conso.gouv.<em>fr</em> peut être amené à vous envoyer des enquêtes de satisfaction. Vous devez consentir expressément à ce que vos données soient traitées à cette fin. Ce traitement repose sur votre consentement, que vous pouvez retirer à tout moment via le formulaire disponible sur',
       enqueteSatisfaction3:
-        'Cela  entraînera l’arrêt de l’envoi de futures enquêtes de satisfaction. Le retrait de votre consentement n’affecte en rien les actions précédemment menées avant ce retrait.',
+        'Cela entraînera l’arrêt de l’envoi de futures enquêtes de satisfaction. Le retrait de votre consentement n’affecte en rien les actions précédemment menées avant ce retrait.',
       enqueteSatisfaction2bis: 'cette page',
     },
     planDuSite: {
@@ -632,61 +623,64 @@ export const fr = {
       signalConsoDescriptionPart2:
         "Pour connaître vos droits, consultez Conso.gouv.<em>fr</em>, <a href='https://www.service-public.gouv.fr/particuliers/vosdroits/N19803' target='_blank'>https://www.service-public.gouv.fr/particuliers/vosdroits/N19803</a> et <a href='https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire' target='_blank'>https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-fiches-pratiques-sommaire</a>.",
       signalConsoDescriptionPart3:
-        "Il ne doit en aucun cas s'agir d'une urgence nécessitant l'intervention des services de secours. ",
+        'Il ne doit en aucun cas s’agir d’une urgence nécessitant l’intervention des services de secours. ',
       appelUrgence: 'Dans ce cas, il faut appeler le « 112 ».',
       servicePayantTitle: 'Ce service est-il payant ?',
       servicePayantDescription: 'Le site est accessible gratuitement à tout utilisateur ayant un accès à internet.',
-      signalerTitle: 'Quelles réclamations peut-on faire ?  ',
+      signalerTitle: 'Quelles réclamations peut-on faire ?',
       signalerDescription:
         'Vous pouvez faire une réclamation à une entreprise : manquement au Code de la consommation ou litige contractuel. Il n’est pas possible de faire une réclamation contre un particulier.',
       traiteSignalementsTitle: 'Qui traite les réclamations ?',
       traiteSignalementsDescription:
-        'L’entreprise traite votre réclamation. Dans tous les cas, votre réclamation est enregistrée dans la base de la DGCCRF (Direction générale de la concurrence, de la consommation et de la répression des fraudes).  ',
+        'L’entreprise traite votre réclamation. Dans tous les cas, votre réclamation est enregistrée dans la base de la DGCCRF (Direction générale de la concurrence, de la consommation et de la répression des fraudes).',
       signalementsVisibles: 'Les réclamations sont ensuite visibles :',
       signalementsVisibleEntreprise: 'par le professionnel, dont l’entreprise a été mise en cause,',
       signalementsVisibleDGCCRF: 'par les agents de la DGCCRF, qui sont habilités à faire des enquêtes.',
       anonymatTitle: 'Les réclamations sont-elles anonymes ?',
       anonymatDescriptionPart1:
-        'L’utilisateur doit s’identifier auprès de la DGCCRF en donnant son nom, son prénom et son adresse courriel.',
+        'L’utilisateur doit s’identifier auprès de la DGCCRF et de l’entreprise en donnant son nom, son prénom et son adresse courriel.',
       anonymatDescriptionPart2:
-        'Pour poser une question à la DGCCRF ou lui faire un signalement sans révéler votre identité à l’entreprise, utilisez les démarches numériques de la DGCCRF sur Conso.gouv.<em>fr</em>.  ',
+        'Pour poser une question à la DGCCRF ou lui faire un signalement sans révéler votre identité à l’entreprise, utilisez les démarches numériques de la DGCCRF sur Conso.gouv.<em>fr</em>.',
       suiviDossierTitle: 'Existe-t-il un suivi de dossier ?',
       suiviDossierDescription:
         'Le site signal.conso.gouv.fr ne propose pas de suivi personnalisé des dossiers par la DGCCRF mais des courriels de confirmation vous seront adressés en cas de réponse de l’entreprise.',
       risqueDenonciationTitle: 'Quel est le risque en cas de dénonciation mensongère ?',
       risqueDenonciationDescription1:
-        "L’article 226-10 du Code Pénal dispose que \"la dénonciation, effectuée par tout moyen et dirigée contre une personne déterminée, d'un fait qui est de nature à entraîner des sanctions judiciaires, administratives ou disciplinaires et que l'on sait totalement ou partiellement inexact, lorsqu'elle est adressée soit à un officier de justice ou de police administrative ou judiciaire, soit à une autorité ayant le pouvoir d'y donner suite ou de saisir l'autorité compétente, soit aux supérieurs hiérarchiques ou à l'employeur de la personne dénoncée, est punie de cinq ans d'emprisonnement et de 45 000 € d'amende.\"",
+        'L’article 226-10 du Code pénal dispose que "la dénonciation, effectuée par tout moyen et dirigée contre une personne déterminée, d’un fait qui est de nature à entraîner des sanctions judiciaires, administratives ou disciplinaires et que l’on sait totalement ou partiellement inexact, lorsqu’elle est adressée soit à un officier de justice ou de police administrative ou judiciaire, soit à une autorité ayant le pouvoir d’y donner suite ou de saisir l’autorité compétente, soit aux supérieurs hiérarchiques ou à l’employeur de la personne dénoncée, est punie de cinq ans d’emprisonnement et de 45 000 € d’amende."',
       risqueDenonciationDescription2:
-        'Le détournement du site signal.conso.gouv.fr pour faire des dénonciations mensongères fera l’objet de poursuites judiciaires.  ',
+        'Le détournement du site signal.conso.gouv.fr pour faire des dénonciations mensongères fera l’objet de poursuites judiciaires.',
       traitementSignalementsAbusifsTitle: 'Traitement des réclamations abusives ou frauduleuses',
       traitementSignalementsAbusifsDescription1:
-        "Le droit de saisine par voie électronique ne s’applique pas aux envois abusifs. Un envoi est abusif par son nombre, son caractère répétitif ou systématique (article L. 112-11 du Code des relations entre le public et l'administration). Il l’est aussi s’il menace la sécurité des systèmes d’information, ou s’il porte atteinte à des personnes physiques ou morales (menace de mort, insulte…).  ",
+        'Le droit de saisine par voie électronique ne s’applique pas aux envois abusifs. Un envoi est abusif par son nombre, son caractère répétitif ou systématique (article L. 112-11 du Code des relations entre le public et l’administration). Il l’est aussi s’il menace la sécurité des systèmes d’information, ou s’il porte atteinte à des personnes physiques ou morales (menace de mort, insulte…).',
       traitementSignalementsAbusifsDescription2:
-        'Les réclamations répétées qui perturbent le service ou lui imposent une charge disproportionnée peuvent entraîner le blocage des adresses concernées.  ',
+        'Les réclamations répétées qui perturbent le service ou lui imposent une charge disproportionnée peuvent entraîner le blocage des adresses concernées.',
       mentionsLegalesTitle: 'Mentions légales',
       mentionsLegalesDescriptionPart1:
         'Le site signal.conso.gouv.fr est édité par la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), 59 boulevard Vincent Auriol, 75703 Paris Cedex 13.',
-      mentionsLegalesDescriptionPart2:
-        'Le site signal.conso.gouv.fr est hébergé par la société Clever Cloud, 4 rue Voltaire, 44000 Nantes. Téléphone : 02 85 52 07 69  ',
+      mentionsLegalesDescriptionPart2: 'Directeur de la publication : Isabelle Collin, Directrice de programme',
+      mentionsLegalesDescriptionPart3:
+        'Conception et développement : Klee Group, Rue de la Boursidière Bât. N, 92350 Le Plessis-Robinson',
+      mentionsLegalesDescriptionPart4:
+        'Le site signal.conso.gouv.fr est hébergé par la société Clever Cloud, 4 rue Voltaire, 44000 Nantes. Téléphone : 02 85 52 07 69',
       proprieteIntellectuelleTitle: 'Propriété intellectuelle',
       proprieteIntellectuelleDescription:
-        "Les marques, logos, signes et tout autre contenu du site font l'objet d'une protection par le Code de la propriété intellectuelle et plus particulièrement par le droit d'auteur.",
+        'Les marques, logos, signes et tout autre contenu du site font l’objet d’une protection par le Code de la propriété intellectuelle et plus particulièrement par le droit d’auteur.',
     },
     conditionsGeneralesUtilisationPro: {
       intro:
-        "Les conditions générales d'utilisation doivent être acceptées par le professionnel afin d’utiliser le site signal.conso.gouv.fr.",
-      gratuiteTitle: 'Gratuité de la plate-forme signal.conso.gouv.fr',
+        'Les conditions générales d’utilisation doivent être acceptées par le professionnel afin d’utiliser le site signal.conso.gouv.fr.',
+      gratuiteTitle: 'Gratuité de la plateforme signal.conso.gouv.fr',
       gratuiteContent: 'Le site est accessible gratuitement aux professionnels.',
       reclamationsContent1:
         'Si vous recevez une sollicitation vous réclamant une somme d’argent dans le cadre de signal.conso.gouv.fr, refusez la proposition et alertez rapidement la DDPP ou la DREETS de votre département.',
-      reclamationsContent2: 'Coordonnées disponibles ici:',
+      reclamationsContent2: 'Coordonnées disponibles ici :',
       coordonneesTitle: 'coordonnées des DDPP et DDCSPP (nouvelle fenêtre)',
       coordonneesLink: 'https://www.economie.gouv.fr/dgccrf/coordonnees-des-DDPP-et-DDCSPP',
       objectionsTitle: 'Objections quant à la réclamation déposée',
       objectionsContent1:
         'Si vous contestez la réclamation qui a été déposée, vous pouvez le notifier directement dans votre espace professionnel.',
       objectionsContent2:
-        "Votre réponse sera transmise au consommateur et à la DGCCRF. Un second espace de réponse permet d'apporter des éléments à la connaissance de la DGCCRF seulement. Vous pouvez y joindre des pièces jointes.",
+        'Votre réponse sera transmise au consommateur et à la DGCCRF. Un second espace de réponse permet d’apporter des éléments à la connaissance de la DGCCRF seulement. Vous pouvez y joindre des pièces jointes.',
       objectionsReminder: 'Pour rappel, ce sont les constatations effectuées par les enquêteurs lors d’un contrôle qui font foi.',
       contactTitle: 'Prise de contact avec le consommateur',
       contactContent:
@@ -697,15 +691,15 @@ export const fr = {
       contactAbuse: 'Tout abus pourra entraîner des poursuites judiciaires.',
       denonciationTitle: 'Dénonciation mensongère',
       denonciationContent:
-        "L’article 226-10 du Code Pénal dispose que \"la dénonciation, effectuée par tout moyen et dirigée contre une personne déterminée, d'un fait qui est de nature à entraîner des sanctions judiciaires, administratives ou disciplinaires et que l'on sait totalement ou partiellement inexact, lorsqu'elle est adressée soit à un officier de justice ou de police administrative ou judiciaire, soit à une autorité ayant le pouvoir d'y donner suite ou de saisir l'autorité compétente, soit aux supérieurs hiérarchiques ou à l'employeur de la personne dénoncée, est punie de cinq ans d'emprisonnement et de 45 000 € d'amende.\"",
+        'L’article 226-10 du Code pénal dispose que "la dénonciation, effectuée par tout moyen et dirigée contre une personne déterminée, d’un fait qui est de nature à entraîner des sanctions judiciaires, administratives ou disciplinaires et que l’on sait totalement ou partiellement inexact, lorsqu’elle est adressée soit à un officier de justice ou de police administrative ou judiciaire, soit à une autorité ayant le pouvoir d’y donner suite ou de saisir l’autorité compétente, soit aux supérieurs hiérarchiques ou à l’employeur de la personne dénoncée, est punie de cinq ans d’emprisonnement et de 45 000 € d’amende."',
       denonciationPunishment:
-        "Le détournement du site signal.conso.gouv.fr pour faire des dénonciations mensongères fera l'objet de poursuites judiciaires.",
+        'Le détournement du site signal.conso.gouv.fr pour faire des dénonciations mensongères fera l’objet de poursuites judiciaires.',
       mentionsLegalesTitle: 'Mentions légales',
       mentionsLegalesContent:
-        'Les mentions légales (éditeur, conception et développement, hébergeur) figurent dans l’onglet Consommateur.  ',
+        'Les mentions légales (éditeur, conception et développement, hébergeur) figurent dans l’onglet Consommateur.',
       proprieteIntellectuelleTitle: 'Propriété intellectuelle',
       proprieteIntellectuelleContent:
-        "Les marques, logos, signes et tout autre contenu du site font l'objet d'une protection par le Code de la propriété intellectuelle et plus particulièrement par le droit d'auteur.",
+        'Les marques, logos, signes et tout autre contenu du site font l’objet d’une protection par le Code de la propriété intellectuelle et plus particulièrement par le droit d’auteur.',
     },
     footer: {
       consoGouvText:
@@ -1426,7 +1420,7 @@ contacter directement.`,
       'Je donne mon accord pour être recontacté(e) dans le cadre d’enquêtes ultérieures. Mes données ne seront utilisées qu’à des fins d’analyse et resteront strictement confidentielles.',
     removeConsent: {
       removeConsentdTitle: 'Désinscription réussie',
-      removeConsentdSuccessMessage: "Vous êtes désinscrit(e). Nous ne vous enverrons plus d'enquêtes. Merci opur votre aide.",
+      removeConsentdSuccessMessage: "Vous êtes désinscrit(e). Nous ne vous enverrons plus d'enquêtes. Merci pour votre aide.",
       removeConsent: 'Se désinscrire',
       removeConsentFromSurvey: "Je ne souhaite plus recevoir d'enquêtes de satisfaction.",
       emailDesc: `Courriel utilisé pour votre réclamation.`,

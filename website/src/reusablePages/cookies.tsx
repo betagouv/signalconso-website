@@ -23,9 +23,7 @@ export const Cookies = ({params}: any) => {
       <h2 className="fr-h4">{m.cookies.banniereTitre}</h2>
       <p>{m.cookies.banniereContenu}</p>
       <p>{m.cookies.respectLoiContenu}</p>
-      {m.cookies.cookiesTechniquesTitre}
-      <br />
-      <p>{m.cookies.cookiesTechniquesContenu}</p>
+      <p>{m.cookies.cookiesTechniques}</p>
       <h2 className="fr-h4">{m.cookies.definitionTitre}</h2>
       <p>{m.cookies.definition}</p>
       <h3 className="fr-h6">{m.cookies.natureTitre}</h3>
@@ -88,7 +86,7 @@ export const Cookies = ({params}: any) => {
       <p>{m.cookies.cookiesMatomo}</p>
       <p>
         <span dangerouslySetInnerHTML={{__html: m.cookies.renseignementsSuiviAudience}} />
-        <Link href={pagesDefs.suiviEtViePrivee.urlRelative}>{m.cookies.renseignementsSuiviAudienceLink}</Link>
+        <Link href={pagesDefs.suiviEtViePrivee.urlRelative}>{m.cookies.renseignementsSuiviAudienceLink}</Link>.
       </p>
       <h3 className="fr-h6">{m.cookies.accepterRefuserTitre}</h3>
       <p>{m.cookies.parametrerNavigateurContenu1}</p>
@@ -98,7 +96,7 @@ export const Cookies = ({params}: any) => {
           <p>
             <Link
               target="_blank"
-              href="https://support.microsoft.com/fr-fr/edge/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use"
+              href="https://support.microsoft.com/fr-fr/microsoft-edge/supprimer-les-cookies-dans-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09"
             >
               {m.cookies.edge}
             </Link>
@@ -113,7 +111,9 @@ export const Cookies = ({params}: any) => {
         </li>
         <li>
           <p>
-            <Link href="https://support.mozilla.org/fr/kb/activer-desactiver-cookies-preferences">{m.cookies.firefox}</Link>
+            <Link target="_blank" href="https://support.mozilla.org/fr/kb/activer-desactiver-cookies-preferences">
+              {m.cookies.firefox}
+            </Link>
           </p>
         </li>
         <li>
@@ -129,6 +129,7 @@ export const Cookies = ({params}: any) => {
         <Link target="_blank" href="https://www.cnil.fr/fr/cookies-les-outils-pour-les-maitriser">
           {m.cookies.plusRenseignementsCNILLink}
         </Link>
+        .
       </p>
     </ContentPageContainer>
   )
