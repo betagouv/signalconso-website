@@ -57,9 +57,7 @@ const LayoutCore: ({children}: {children: React.ReactNode}) => JSX.Element = ({c
 }
 
 function checkIsWebView(pathname: string, currentLang: AppLang) {
-  const regexPattern = `^\\/${currentLang}\\/webview\\/`
-  const regex = new RegExp(regexPattern)
-  return regex.test(pathname)
+  return pathname.startsWith(`/${currentLang}/webview/`)
 }
 
 const Base = ({children}: {children: React.ReactNode}) => {
