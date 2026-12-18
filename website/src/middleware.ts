@@ -14,7 +14,6 @@ export function middleware(request: any) {
   const currentPathLang = pathname!.toLowerCase().split('/')[1]
   const currentCookieLang: string | undefined = request.cookies.get('NEXT_LANG')?.value
 
-  currentCookieLang && removeUnsupportedLangInCookiesIfAny(request, currentCookieLang)
   // No local in path, get the cookie lang or header lang or default lang
   if (pathIsMissingSupportedLang) {
     //Should always redirect to French version when /webview with no lang to ensure backward compatibility to mobile app
@@ -38,12 +37,6 @@ const isWebview = (pathname: string) => {
   return regex.test(pathname)
 }
 
-function removeUnsupportedLangInCookiesIfAny(request: any, currentCookieLang: string) {
-  if (getSupportedLang(currentCookieLang)) {
-    request.cookies.delete('NEXT_LANG')
-  }
-}
-
 function buildRedirectToNewLangResponse(request: any, redirectUrl: string, newLang: string) {
   // You have to clone the url to keep query params
   const url = request.nextUrl.clone()
@@ -65,16 +58,14 @@ function buildRewriteToNewLangResponse(request: any, rewriteUrl: string, newLang
 }
 
 function computeLang(currentCookieLang: string | undefined, headers: any) {
-  if (currentCookieLang) {
-    return currentCookieLang
-  } else {
-    return AppLangs.fr
-  }
+  // The cookie comes from the client: an unsupported lang would cause a redirect loop
+  return (currentCookieLang && getSupportedLang(currentCookieLang)) || AppLangs.fr
 }
 
 export const config = {
   matcher: [
-    // Skip all internal paths (_next)
-    '/((?!api|_next/static|sitemap.xml|robots.txt|_next/image|image|icons|favicon.ico).*)',
+    // Skip only Next internals and actual static files. Do not exclude by bare prefix: anything else
+    // (/icons/contact, /image<payload>, /apifoo/contact) would reach app/[lang] with an invalid lang
+    '/((?!_next/static/|_next/image|(?:sitemap\\.xml|robots\\.txt|favicon\\.ico)$|(?:image|icons)/.*\\.[a-zA-Z0-9]+$).*)',
   ],
 }
